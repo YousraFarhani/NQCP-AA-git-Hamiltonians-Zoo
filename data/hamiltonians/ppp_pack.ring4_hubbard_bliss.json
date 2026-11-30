@@ -1,0 +1,162 @@
+{
+ "name": "ppp_pack.ring4_hubbard_bliss",
+ "family": "pi-electron",
+ "collection": "ppp_pack",
+ "description": "PPP pack v1.1: square cyclobutadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+ "references": [
+  "Schulten1976",
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964",
+  "Loaiza2023"
+ ],
+ "n_qubits": 8,
+ "constant": -33.51,
+ "terms": [
+  [
+   -1.2951850000000003,
+   "X0 X1"
+  ],
+  [
+   -1.2951849999999998,
+   "X0 Z1 Z2 X3"
+  ],
+  [
+   -1.2951850000000003,
+   "Y0 Y1"
+  ],
+  [
+   -1.2951849999999998,
+   "Y0 Z1 Z2 Y3"
+  ],
+  [
+   2.7825,
+   "Z0 Z4"
+  ],
+  [
+   -1.2951849999999998,
+   "X1 X2"
+  ],
+  [
+   -1.2951849999999998,
+   "Y1 Y2"
+  ],
+  [
+   2.7825,
+   "Z1 Z5"
+  ],
+  [
+   -1.2951850000000003,
+   "X2 X3"
+  ],
+  [
+   -1.2951850000000003,
+   "Y2 Y3"
+  ],
+  [
+   2.7825,
+   "Z2 Z6"
+  ],
+  [
+   2.7825,
+   "Z3 Z7"
+  ],
+  [
+   -1.2951850000000003,
+   "X4 X5"
+  ],
+  [
+   -1.2951849999999998,
+   "X4 Z5 Z6 X7"
+  ],
+  [
+   -1.2951850000000003,
+   "Y4 Y5"
+  ],
+  [
+   -1.2951849999999998,
+   "Y4 Z5 Z6 Y7"
+  ],
+  [
+   -1.2951849999999998,
+   "X5 X6"
+  ],
+  [
+   -1.2951849999999998,
+   "Y5 Y6"
+  ],
+  [
+   -1.2951850000000003,
+   "X6 X7"
+  ],
+  [
+   -1.2951850000000003,
+   "Y6 Y7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 20,
+  "one_norm": 31.852960000000003,
+  "max_weight": 4,
+  "mean_weight": 2.4,
+  "diagonal_fraction": 0.2,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 16,
+  "commuting_groups": 3,
+  "largest_group": 8,
+  "max_group_support": 8,
+  "qwc_groups": 5,
+  "anticommuting_density": 0.25263157894736843,
+  "commutator_weight": 284.32667869520003
+ },
+ "spectrum": {
+  "e_min": -49.8730645490561,
+  "e_max": -17.146935450943968,
+  "spectral_norm": 49.8730645490561,
+  "spectral_norm_traceless": 16.363064549056105,
+  "lambda_over_norm": 1.946637801525841
+ },
+ "checks": [
+  {
+   "level": "consistency",
+   "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+   "reference": 0.0,
+   "computed": 3.552713678800501e-15,
+   "error": 3.552713678800501e-15,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+   "reference": -49.8730645491,
+   "computed": -49.873064549056075,
+   "error": 4.3925751924689393e-11,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+   "reference": 0.0,
+   "computed": 4.391154106997419e-11,
+   "error": 4.391154106997419e-11,
+   "passed": true
+  }
+ ]
+}

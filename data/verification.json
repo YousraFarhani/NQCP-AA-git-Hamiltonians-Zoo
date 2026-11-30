@@ -1,0 +1,2962 @@
+{
+ "mol_HeHp": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 4,
+  "terms": 26,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 8.881784197001252e-16,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -2.841382489828413,
+    "computed": -2.8413824898284172,
+    "error": 4.440892098500626e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -2.8510240299774203,
+    "computed": -2.851024029977424,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   }
+  ]
+ },
+ "mol_H2": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 4,
+  "terms": 14,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.1102230246251565e-16,
+    "error": 1.1102230246251565e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -1.1166843870853405,
+    "computed": -1.11668438708534,
+    "error": 4.440892098500626e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -1.137270174660903,
+    "computed": -1.137270174660902,
+    "error": 1.1102230246251565e-15,
+    "passed": true
+   }
+  ]
+ },
+ "mol_H4": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 184,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.1657341758564144e-15,
+    "error": 1.1657341758564144e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -2.124259738972778,
+    "computed": -2.1242597389727833,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -2.180316614323861,
+    "computed": -2.180316614323862,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   }
+  ]
+ },
+ "mol_H6": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 918,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -3.135532213966318,
+    "computed": -3.1355322139663206,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -3.236066279892345,
+    "computed": -3.2360662798923343,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   }
+  ]
+ },
+ "mol_LiH": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 630,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 3.3306690738754696e-15,
+    "error": 3.3306690738754696e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -7.8620238601271195,
+    "computed": -7.862023860127086,
+    "error": 3.375077994860476e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -7.882401932290221,
+    "computed": -7.882401932290186,
+    "error": 3.4638958368304884e-14,
+    "passed": true
+   }
+  ]
+ },
+ "mol_BeH2": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 14,
+  "terms": 665,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 2.67841304690819e-15,
+    "error": 2.67841304690819e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -15.560334935987179,
+    "computed": -15.560334935987171,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -15.595182356661617,
+    "computed": -15.59518235666173,
+    "error": 1.1368683772161603e-13,
+    "passed": true
+   }
+  ]
+ },
+ "mol_H2O": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 14,
+  "terms": 1085,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.5987211554602254e-14,
+    "error": 1.5987211554602254e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -74.96296748333049,
+    "computed": -74.96296748333013,
+    "error": 3.552713678800501e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -75.01247644145482,
+    "computed": -75.01247644145543,
+    "error": 6.110667527536862e-13,
+    "passed": true
+   }
+  ]
+ },
+ "mol_NH3": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 16,
+  "terms": 3096,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 8.323767447012783e-08,
+    "error": 8.323767447012783e-08,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -55.45454071376642,
+    "computed": -55.45454071376661,
+    "error": 1.9184653865522705e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -55.520401620255214,
+    "computed": -55.520401620256905,
+    "error": 1.6910917111090384e-12,
+    "passed": true
+   }
+  ]
+ },
+ "mol_CH4": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 18,
+  "terms": 6891,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -39.72680917154475,
+    "computed": -39.72680917154442,
+    "error": 3.339550858072471e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -39.805685294061966,
+    "computed": -39.80568529406282,
+    "error": 8.526512829121202e-13,
+    "passed": true
+   }
+  ]
+ },
+ "mol_N2": {
+  "family": "ab-initio",
+  "collection": "core",
+  "qubits": 20,
+  "terms": 3154,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -107.49589330783441,
+    "computed": -107.49589330783245,
+    "error": 1.9610979506978765e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -107.65282873057744,
+    "computed": -107.6528287305772,
+    "error": 2.4158453015843406e-13,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_ethylene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 4,
+  "terms": 14,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "identical to the PPPToolbox ethylene export",
+    "reference": 0.0,
+    "computed": 4.440892098500626e-16,
+    "error": 4.440892098500626e-16,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -4.8,
+    "computed": -4.8,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_allyl": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 6,
+  "terms": 29,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.9539925233402755e-14,
+    "error": 1.9539925233402755e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -6.788225099390856,
+    "computed": -6.788225099390855,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_butadiene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 48,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 6.394884621840902e-14,
+    "error": 6.394884621840902e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -10.73312629199899,
+    "computed": -10.733126291999,
+    "error": 8.881784197001252e-15,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_cyclobutadiene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 52,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-14,
+    "error": 1.7763568394002505e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -9.600000000000003,
+    "computed": -9.600000000000003,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_hexatriene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 98,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 4.618527782440651e-14,
+    "error": 4.618527782440651e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -16.771004195687684,
+    "computed": -16.771004195687702,
+    "error": 1.7763568394002505e-14,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_benzene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 102,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 2.984279490192421e-13,
+    "error": 2.984279490192421e-13,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -19.200000000000003,
+    "computed": -19.199999999999967,
+    "error": 3.552713678800501e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel benzene pi energy 6 alpha + 8 beta (beta = -2.4 eV)",
+    "reference": -19.2,
+    "computed": -19.199999999999967,
+    "error": 3.197442310920451e-14,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_naphthalene": {
+  "family": "pi-electron",
+  "collection": "core",
+  "qubits": 20,
+  "terms": 254,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.623590151211829e-12,
+    "error": 1.623590151211829e-12,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -32.83977241422615,
+    "computed": -32.839772414226445,
+    "error": 2.984279490192421e-13,
+    "passed": true
+   }
+  ]
+ },
+ "hubbard_dimer": {
+  "family": "lattice-fermion",
+  "collection": "core",
+  "qubits": 4,
+  "terms": 10,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Hubbard dimer: (U - sqrt(U^2 + 16 t^2)) / 2",
+    "reference": -0.8284271247461903,
+    "computed": -0.8284271247461902,
+    "error": 1.1102230246251565e-16,
+    "passed": true
+   }
+  ]
+ },
+ "hubbard_chain_6": {
+  "family": "lattice-fermion",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 38,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -6.987918414869869,
+    "computed": -6.987918414869875,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ "hubbard_square_2x2": {
+  "family": "lattice-fermion",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 28,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -4.0,
+    "computed": -4.000000000000006,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ "hubbard_ladder_3x2": {
+  "family": "lattice-fermion",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 46,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -7.656854249492382,
+    "computed": -7.656854249492392,
+    "error": 9.769962616701378e-15,
+    "passed": true
+   }
+  ]
+ },
+ "ssh_chain_10": {
+  "family": "lattice-fermion",
+  "collection": "core",
+  "qubits": 10,
+  "terms": 18,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (single-particle SSH matrix)",
+    "reference": -4.469490344005434,
+    "computed": -4.469490344005444,
+    "error": 9.769962616701378e-15,
+    "passed": true
+   }
+  ]
+ },
+ "ising_chain_8": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 15,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Majorana, Pfeuty 1970)",
+    "reference": -9.837951447459421,
+    "computed": -9.837951447459444,
+    "error": 2.3092638912203256e-14,
+    "passed": true
+   }
+  ]
+ },
+ "ising_chain_16_h0.5": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 16,
+  "terms": 31,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Majorana, Pfeuty 1970)",
+    "reference": -16.146050955496804,
+    "computed": -16.146050955496854,
+    "error": 4.973799150320701e-14,
+    "passed": true
+   }
+  ]
+ },
+ "ising_square_3x3": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 9,
+  "terms": 21,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "classical limit h = 0: -J x bonds",
+    "reference": -12.0,
+    "computed": -12.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "paramagnetic limit J = 0: -h n",
+    "reference": -9.0,
+    "computed": -9.00000000000001,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "variational bound E0 <= min(limits)",
+    "reference": null,
+    "computed": -13.820790258120464,
+    "error": null,
+    "passed": true
+   }
+  ]
+ },
+ "xy_chain_10": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 10,
+  "terms": 18,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Lieb, Schultz, Mattis 1961)",
+    "reference": -12.053348366664542,
+    "computed": -12.053348366664547,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   }
+  ]
+ },
+ "heisenberg_ring_8": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 24,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -14.604373635748754,
+    "computed": -14.604373635748699,
+    "error": 5.5067062021407764e-14,
+    "passed": true
+   }
+  ]
+ },
+ "heisenberg_ring_12": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 36,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -21.549563669780866,
+    "computed": -21.54956366978083,
+    "error": 3.552713678800501e-14,
+    "passed": true
+   }
+  ]
+ },
+ "heisenberg_ring_16": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 16,
+  "terms": 48,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -28.569185442467166,
+    "computed": -28.569185442467152,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   }
+  ]
+ },
+ "heisenberg_square_4x4": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 16,
+  "terms": 96,
+  "passed": true,
+  "checks": [
+   {
+    "level": "literature",
+    "method": "Schulz, Ziman, Poilblanc (1996): E0/N = -0.701780 (S.S units, Table 2)",
+    "reference": -44.91392,
+    "computed": -44.913932833715556,
+    "error": 1.2833715558713266e-05,
+    "passed": true
+   }
+  ]
+ },
+ "xxz_ring_10": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 10,
+  "terms": 30,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "delta = 1 limit equals the Bethe ansatz",
+    "reference": -18.061785417968224,
+    "computed": -18.06178541796814,
+    "error": 8.526512829121202e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "E0(XXX) <= E0 <= E0(XY): dE0/d(delta) = <ZZ> < 0 for the antiferromagnet",
+    "reference": null,
+    "computed": -15.276131122065769,
+    "error": null,
+    "passed": true
+   }
+  ]
+ },
+ "majumdar_ghosh_ring_10": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 10,
+  "terms": 60,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Majumdar-Ghosh dimer state: E0 = -3N/8 (S.S) = -3N/2 (Pauli)",
+    "reference": -15.0,
+    "computed": -14.999999999999998,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   }
+  ]
+ },
+ "majumdar_ghosh_ring_12": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 72,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Majumdar-Ghosh dimer state: E0 = -3N/8 (S.S) = -3N/2 (Pauli)",
+    "reference": -18.0,
+    "computed": -18.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "toric_code_2x2": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 8,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "all stabilizers commute",
+    "reference": null,
+    "computed": null,
+    "error": null,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "E0 = -(stars + plaquettes) (Kitaev 2003)",
+    "reference": -8.0,
+    "computed": -8.00000000000001,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   }
+  ]
+ },
+ "toric_code_3x3": {
+  "family": "spin",
+  "collection": "core",
+  "qubits": 18,
+  "terms": 18,
+  "passed": true,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "all stabilizers commute",
+    "reference": null,
+    "computed": null,
+    "error": null,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "E0 = -(stars + plaquettes) (Kitaev 2003)",
+    "reference": -18.0,
+    "computed": -18.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "schwinger_8": {
+  "family": "gauge",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 43,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "diagonal equals mass + electric energy from Gauss's law, state by state",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "J = 0 limit: free staggered fermions",
+    "reference": -5.28318766624563,
+    "computed": -5.28318766624563,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "schwinger_12": {
+  "family": "gauge",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 89,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "diagonal equals mass + electric energy from Gauss's law, state by state",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "J = 0 limit: free staggered fermions",
+    "reference": -8.087789889960261,
+    "computed": -8.087789889960245,
+    "error": 1.5987211554602254e-14,
+    "passed": true
+   }
+  ]
+ },
+ "syk_8": {
+  "family": "random",
+  "collection": "core",
+  "qubits": 4,
+  "terms": 70,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 2.4424906541753444e-15,
+    "error": 2.4424906541753444e-15,
+    "passed": true
+   }
+  ]
+ },
+ "syk_12": {
+  "family": "random",
+  "collection": "core",
+  "qubits": 6,
+  "terms": 495,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 6.217248937900877e-15,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ "syk_16": {
+  "family": "random",
+  "collection": "core",
+  "qubits": 8,
+  "terms": 1820,
+  "passed": true,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 3.597122599785507e-14,
+    "error": 3.597122599785507e-14,
+    "passed": true
+   }
+  ]
+ },
+ "random_pauli_12": {
+  "family": "random",
+  "collection": "core",
+  "qubits": 12,
+  "terms": 106,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "Hermitian matrix",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain2_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 4,
+  "terms": 14,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 5.730527163905208e-12,
+    "error": 5.730527163905208e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.197442310920451e-14,
+    "error": 3.197442310920451e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -26.367923501,
+    "computed": -26.367923500985903,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 1.4097167877480388e-11,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain2_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 4,
+  "terms": 6,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.7133852376646246e-11,
+    "error": 4.7133852376646246e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 8.881784197001252e-16,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -26.367923501,
+    "computed": -26.367923500985903,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 1.4097167877480388e-11,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain4_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 48,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.8772539078781847e-11,
+    "error": 1.8772539078781847e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.6290081223123707e-13,
+    "error": 2.6290081223123707e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -53.4859748045,
+    "computed": -53.48597480450904,
+    "error": 9.038103598868474e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.334310688136611e-11,
+    "error": 4.334310688136611e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain4_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 36,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.942446369364916e-11,
+    "error": 3.942446369364916e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 2.6645352591003757e-15,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -53.4859748045,
+    "computed": -53.48597480450904,
+    "error": 9.038103598868474e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.334310688136611e-11,
+    "error": 4.334310688136611e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain6_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 12,
+  "terms": 98,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.739231477899011e-11,
+    "error": 7.739231477899011e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.7053025658242404e-13,
+    "error": 1.7053025658242404e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -80.6456233824,
+    "computed": -80.64562338237782,
+    "error": 2.2183144210430328e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 3.373656909388956e-11,
+    "error": 3.373656909388956e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain6_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 12,
+  "terms": 70,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.70174985214544e-11,
+    "error": 1.70174985214544e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.993605777301127e-15,
+    "error": 7.993605777301127e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -80.6456233824,
+    "computed": -80.64562338237782,
+    "error": 2.2183144210430328e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 3.3729463666531956e-11,
+    "error": 3.3729463666531956e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain8_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 164,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.673345989023801e-10,
+    "error": 2.673345989023801e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 9.237055564881302e-13,
+    "error": 9.237055564881302e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 4.263256414560601e-14,
+    "error": 4.263256414560601e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.814469593,
+    "computed": -107.81446959349422,
+    "error": 4.942251052852953e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.991136393073248e-10,
+    "error": 4.991136393073248e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain8_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 148,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.0878587747574784e-10,
+    "error": 2.0878587747574784e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 6.217248937900877e-15,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.814469593,
+    "computed": -107.81446959349422,
+    "error": 4.942251052852953e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.991420610167552e-10,
+    "error": 4.991420610167552e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain10_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 246,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 8.071765478234738e-12,
+    "error": 8.071765478234738e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.9274360713316128e-12,
+    "error": 2.9274360713316128e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -134.986139232,
+    "computed": -134.98613923239446,
+    "error": 3.944649051845772e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain10_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 214,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.755520421895199e-10,
+    "error": 4.755520421895199e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -134.986139232,
+    "computed": -134.98613923239446,
+    "error": 3.944649051845772e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring4_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 52,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.8482994568767026e-11,
+    "error": 3.8482994568767026e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.126388037344441e-13,
+    "error": 3.126388037344441e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -52.6281515958,
+    "computed": -52.628151595774916,
+    "error": 2.5082158572331537e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.878408622564166e-11,
+    "error": 2.878408622564166e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring4_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 28,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.241318159372895e-11,
+    "error": 1.241318159372895e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -52.6281515958,
+    "computed": -52.628151595774916,
+    "error": 2.5082158572331537e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.8766322657247656e-11,
+    "error": 2.8766322657247656e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring6_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 12,
+  "terms": 102,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.739320047519868e-10,
+    "error": 4.739320047519868e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 4.689582056016661e-13,
+    "error": 4.689582056016661e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.289546495783725e-11,
+    "error": 4.289546495783725e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring6_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 12,
+  "terms": 66,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.759925786856911e-11,
+    "error": 4.759925786856911e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 5.329070518200751e-15,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.290257038519485e-11,
+    "error": 4.290257038519485e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring6_huckel": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 12,
+  "terms": 406,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.5502799871901516e-10,
+    "error": 2.5502799871901516e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 2.581268532253489e-15,
+    "error": 2.581268532253489e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "spectrum equals the site file in every (N_up, N_down) block of the full register",
+    "reference": 0.0,
+    "computed": 5.115907697472721e-13,
+    "error": 5.115907697472721e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.2945202949340455e-11,
+    "error": 4.2945202949340455e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring8_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 168,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.89563944938709e-10,
+    "error": 4.89563944938709e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.808509063674137e-12,
+    "error": 3.808509063674137e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.925035242,
+    "computed": -107.92503524222657,
+    "error": 2.2656365672446555e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.2819790501671378e-10,
+    "error": 2.2819790501671378e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring8_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 120,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.630873379734112e-11,
+    "error": 3.630873379734112e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 5.329070518200751e-15,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.925035242,
+    "computed": -107.92503524222657,
+    "error": 2.2656365672446555e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.2822632672614418e-10,
+    "error": 2.2822632672614418e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring10_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 250,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.657998265931383e-10,
+    "error": 2.657998265931383e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 5.968558980384842e-13,
+    "error": 5.968558980384842e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -136.175304172,
+    "computed": -136.17530417203864,
+    "error": 3.8625103115919046e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring10_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 190,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.1753976398031227e-10,
+    "error": 2.1753976398031227e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -136.175304172,
+    "computed": -136.17530417203864,
+    "error": 3.8625103115919046e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain4_hubbard_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 24,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.7516698922,
+    "computed": -49.751669892205896,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 5.8975047068088315e-12,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain4_hubbard_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 16,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.7516698922,
+    "computed": -49.751669892205896,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 5.8975047068088315e-12,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring4_hubbard_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 28,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.8730645491,
+    "computed": -49.873064549056075,
+    "error": 4.3925751924689393e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.391154106997419e-11,
+    "error": 4.391154106997419e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring4_hubbard_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 20,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.8730645491,
+    "computed": -49.873064549056075,
+    "error": 4.3925751924689393e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.391154106997419e-11,
+    "error": 4.391154106997419e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain10_hubbard_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 66,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-14,
+    "error": 7.105427357601002e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.325825745,
+    "computed": -125.3258257454575,
+    "error": 4.574900458464981e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.chain10_hubbard_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 46,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.325825745,
+    "computed": -125.3258257454575,
+    "error": 4.574900458464981e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring10_hubbard_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 70,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-14,
+    "error": 7.105427357601002e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.947609339,
+    "computed": -125.94760933921255,
+    "error": 2.1255175397527637e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.ring10_hubbard_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 50,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.947609339,
+    "computed": -125.94760933921255,
+    "error": 2.1255175397527637e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 48,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 9.251266419596504e-12,
+    "error": 9.251266419596504e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 9.947598300641403e-14,
+    "error": 9.947598300641403e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1948808725,
+    "computed": -51.19488087247891,
+    "error": 2.1088908397359774e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.100364326906856e-11,
+    "error": 2.100364326906856e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 28,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.9753088054130785e-12,
+    "error": 1.9753088054130785e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1948808725,
+    "computed": -51.19488087247891,
+    "error": 2.1088908397359774e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.1024959551141364e-11,
+    "error": 2.1024959551141364e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_1a1_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 48,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.3447910280083306e-12,
+    "error": 2.3447910280083306e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1516856731,
+    "computed": -51.15168567314618,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.6199488679121714e-11,
+    "error": 4.6199488679121714e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_1a1_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 32,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.7898571513796924e-11,
+    "error": 1.7898571513796924e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1516856731,
+    "computed": -51.15168567314618,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.618527782440651e-11,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_1b1_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 44,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.721822849911405e-11,
+    "error": 3.721822849911405e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.2737367544323206e-13,
+    "error": 2.2737367544323206e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.3996636639656593e-17,
+    "error": 2.3996636639656593e-17,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -50.1602811999,
+    "computed": -50.160281199928605,
+    "error": 2.8606450541701633e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.865618853320484e-11,
+    "error": 2.865618853320484e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.tmm_1b1_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 8,
+  "terms": 32,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.958078640513122e-12,
+    "error": 7.958078640513122e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 2.6645352591003757e-15,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -50.1602811999,
+    "computed": -50.160281199928605,
+    "error": 2.8606450541701633e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.8634872251132037e-11,
+    "error": 2.8634872251132037e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.m_xylylene_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 168,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.509956852416508e-10,
+    "error": 4.509956852416508e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 8.100187187665142e-13,
+    "error": 8.100187187665142e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.48860367,
+    "computed": -107.48860367001102,
+    "error": 1.1013412404281553e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 6.761524673493113e-11,
+    "error": 6.761524673493113e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.m_xylylene_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 16,
+  "terms": 112,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.511502200126415e-11,
+    "error": 3.511502200126415e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.48860367,
+    "computed": -107.48860367001102,
+    "error": 1.1013412404281553e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 6.743050562363351e-11,
+    "error": 6.743050562363351e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.naphthalene_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 254,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.249613994034007e-10,
+    "error": 4.249613994034007e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.7337242752546445e-12,
+    "error": 1.7337242752546445e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -138.306932591,
+    "computed": -138.3069325909145,
+    "error": 8.549250196665525e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.naphthalene_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 178,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.4579451241588686e-11,
+    "error": 4.4579451241588686e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -138.306932591,
+    "computed": -138.3069325909145,
+    "error": 8.549250196665525e-11,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.azulene_site": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 254,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.8849277694243938e-10,
+    "error": 1.8849277694243938e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.083755473198835e-12,
+    "error": 3.083755473198835e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -137.184394083,
+    "computed": -137.1843940828517,
+    "error": 1.483044798078481e-10,
+    "passed": true
+   }
+  ]
+ },
+ "ppp_pack.azulene_bliss": {
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "qubits": 20,
+  "terms": 206,
+  "passed": true,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.6513013179064728e-10,
+    "error": 1.6513013179064728e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -137.184394083,
+    "computed": -137.1843940828517,
+    "error": 1.483044798078481e-10,
+    "passed": true
+   }
+  ]
+ }
+}

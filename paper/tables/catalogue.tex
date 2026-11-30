@@ -1,0 +1,61 @@
+\begin{longtable}{@{}l r r r r r r r r r c r@{}}
+\caption{The 41 core instances. $n$: qubits; $L$: Pauli terms (identity excluded); $\lambda$: Pauli 1-norm; diag.: fraction of $Z$-only terms; $|c|$: distinct coefficient magnitudes; $G$ and QWC: commuting and qubit-wise commuting groups; $W$: commutator weight (Eq.~\eqref{eq:W}); $\lambda/\|H\|$: 1-norm over the spectral norm of the traceless part ($n\le16$); Lvl: strongest validation level (E exact, I independent, L literature, C consistency); Dev.: largest deviation over all checks.}
+\label{tab:catalogue}\\
+\toprule
+Instance & $n$ & $L$ & $\lambda$ & diag. & $|c|$ & $G$ & QWC & $W$ & $\lambda/\|H\|$ & Lvl & Dev. \\
+\midrule
+\endfirsthead
+\toprule
+Instance & $n$ & $L$ & $\lambda$ & diag. & $|c|$ & $G$ & QWC & $W$ & $\lambda/\|H\|$ & Lvl & Dev. \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{12}{@{}l}{\emph{ab initio molecules}} \\
+\quad mol\_HeHp & 4 & 26 & 3.48 & 0.38 & 10 & 3 & 9 & 2.09 & 1.19 & I & $4{\times}10^{-15}$ \\
+\quad mol\_H2 & 4 & 14 & 1.89 & 0.71 & 7 & 2 & 5 & 0.286 & 1.82 & I & $10^{-15}$ \\
+\quad mol\_H4 & 8 & 184 & 7.66 & 0.20 & 50 & 10 & 69 & 17.2 & 2.14 & I & $5{\times}10^{-15}$ \\
+\quad mol\_H6 & 12 & 918 & 17.6 & 0.08 & 201 & 37 & 312 & 98.8 & 2.86 & I & $10^{-14}$ \\
+\quad mol\_LiH & 12 & 630 & 12.3 & 0.12 & 121 & 39 & 177 & 17.7 & 2.05 & I & $3{\times}10^{-14}$ \\
+\quad mol\_BeH2 & 14 & 665 & 21.5 & 0.16 & 138 & 36 & 215 & 57.7 & 1.78 & I & $10^{-13}$ \\
+\quad mol\_H2O & 14 & 1085 & 72 & 0.10 & 245 & 51 & 345 & 411 & 1.29 & I & $6{\times}10^{-13}$ \\
+\quad mol\_NH3 & 16 & 3096 & 66.1 & 0.04 & 613 & 105 & 1029 & 455 & 1.44 & I & $8{\times}10^{-8}$ \\
+\quad mol\_CH4 & 18 & 6891 & 68.5 & 0.02 & 994 & 197 & 2337 & 731 & -- & I & $9{\times}10^{-13}$ \\
+\quad mol\_N2 & 20 & 3154 & 119 & 0.07 & 407 & 90 & 1280 & 1523 & -- & I & $2{\times}10^{-12}$ \\
+\multicolumn{12}{@{}l}{\emph{$\pi$-electron (PPP)}} \\
+\quad ppp\_ethylene & 4 & 14 & 29.3 & 0.71 & 4 & 2 & 3 & 144 & 1.20 & I & $10^{-14}$ \\
+\quad ppp\_allyl & 6 & 29 & 55.1 & 0.72 & 5 & 3 & 3 & 421 & 1.21 & I & $2{\times}10^{-14}$ \\
+\quad ppp\_butadiene & 8 & 48 & 84.8 & 0.75 & 7 & 3 & 3 & 785 & 1.20 & I & $6{\times}10^{-14}$ \\
+\quad ppp\_cyclobutadiene & 8 & 52 & 94.2 & 0.69 & 6 & 3 & 5 & 1129 & 1.26 & I & $2{\times}10^{-14}$ \\
+\quad ppp\_hexatriene & 12 & 98 & 152 & 0.80 & 10 & 3 & 3 & 1685 & 1.19 & I & $5{\times}10^{-14}$ \\
+\quad ppp\_benzene & 12 & 102 & 170 & 0.76 & 6 & 3 & 5 & 2237 & 1.20 & E & $3{\times}10^{-13}$ \\
+\quad ppp\_naphthalene & 20 & 254 & 367 & 0.83 & 10 & 4 & 9 & 5881 & -- & I & $2{\times}10^{-12}$ \\
+\multicolumn{12}{@{}l}{\emph{lattice fermions}} \\
+\quad hubbard\_dimer & 4 & 10 & 8 & 0.60 & 2 & 2 & 5 & 16 & 1.33 & E & $10^{-16}$ \\
+\quad hubbard\_chain\_6 & 12 & 38 & 28 & 0.47 & 2 & 3 & 5 & 88 & 1.56 & I & $6{\times}10^{-15}$ \\
+\quad hubbard\_square\_2x2 & 8 & 28 & 20 & 0.43 & 2 & 3 & 13 & 72 & 1.67 & I & $6{\times}10^{-15}$ \\
+\quad hubbard\_ladder\_3x2 & 12 & 46 & 32 & 0.39 & 2 & 4 & 17 & 132 & 1.78 & I & $10^{-14}$ \\
+\quad ssh\_chain\_10 & 10 & 18 & 6.5 & 0.00 & 2 & 2 & 2 & 4 & 1.45 & E & $10^{-14}$ \\
+\multicolumn{12}{@{}l}{\emph{spin models}} \\
+\quad ising\_chain\_8 & 8 & 15 & 15 & 0.47 & 1 & 2 & 2 & 28 & 1.52 & E & $2{\times}10^{-14}$ \\
+\quad ising\_chain\_16\_h0.5 & 16 & 31 & 23 & 0.48 & 2 & 2 & 2 & 30 & 1.42 & E & $5{\times}10^{-14}$ \\
+\quad ising\_square\_3x3 & 9 & 21 & 21 & 0.57 & 1 & 2 & 2 & 48 & 1.52 & C & $10^{-14}$ \\
+\quad xy\_chain\_10 & 10 & 18 & 18 & 0.00 & 1 & 2 & 2 & 32 & 1.49 & E & $5{\times}10^{-15}$ \\
+\quad heisenberg\_ring\_8 & 8 & 24 & 24 & 0.33 & 1 & 3 & 3 & 96 & 1.64 & E & $6{\times}10^{-14}$ \\
+\quad heisenberg\_ring\_12 & 12 & 36 & 36 & 0.33 & 1 & 3 & 3 & 144 & 1.67 & E & $4{\times}10^{-14}$ \\
+\quad heisenberg\_ring\_16 & 16 & 48 & 48 & 0.33 & 1 & 3 & 3 & 192 & 1.68 & E & $10^{-14}$ \\
+\quad heisenberg\_square\_4x4 & 16 & 96 & 96 & 0.33 & 1 & 3 & 3 & 1152 & 2.14 & L & $10^{-5}$ \\
+\quad xxz\_ring\_10 & 10 & 30 & 25 & 0.33 & 2 & 3 & 3 & 80 & 1.64 & E & $9{\times}10^{-14}$ \\
+\quad majumdar\_ghosh\_ring\_10 & 10 & 60 & 45 & 0.33 & 2 & 3 & 3 & 390 & 3.00 & E & $2{\times}10^{-15}$ \\
+\quad majumdar\_ghosh\_ring\_12 & 12 & 72 & 54 & 0.33 & 2 & 3 & 3 & 468 & 3.00 & E & $0$ \\
+\quad toric\_code\_2x2 & 8 & 8 & 8 & 0.50 & 1 & 1 & 2 & 0 & 1.00 & E & $10^{-14}$ \\
+\quad toric\_code\_3x3 & 18 & 18 & 18 & 0.50 & 1 & 1 & 2 & 0 & -- & E & $0$ \\
+\multicolumn{12}{@{}l}{\emph{lattice gauge}} \\
+\quad schwinger\_8 & 8 & 43 & 43.5 & 0.67 & 11 & 3 & 3 & 196 & 1.19 & I & $0$ \\
+\quad schwinger\_12 & 12 & 89 & 140 & 0.75 & 17 & 3 & 3 & 792 & 1.08 & I & $2{\times}10^{-14}$ \\
+\multicolumn{12}{@{}l}{\emph{random / SYK}} \\
+\quad syk\_8 & 4 & 70 & 5.86 & 0.09 & 70 & 6 & 41 & 15.8 & 3.71 & I & $2{\times}10^{-15}$ \\
+\quad syk\_12 & 6 & 495 & 23.6 & 0.03 & 495 & 58 & 186 & 288 & 10.11 & I & $6{\times}10^{-15}$ \\
+\quad syk\_16 & 8 & 1820 & 55.5 & 0.02 & 1820 & 129 & 571 & 1572 & 17.87 & I & $4{\times}10^{-14}$ \\
+\quad random\_pauli\_12 & 12 & 106 & 91.6 & 0.11 & 106 & 16 & 15 & 2249 & 2.99 & C & $0$ \\
+\end{longtable}

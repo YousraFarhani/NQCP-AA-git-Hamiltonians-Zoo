@@ -1,0 +1,35 @@
+\begin{table}[H]
+\centering
+\small
+\caption{The PPP Pauli pack. Pairs give site / BLISS values; $L$: Pauli terms; $|c|$: distinct coefficient magnitudes (tolerance $10^{-10}$~eV); $G$: commuting groups (equal for both variants); $\lambda$: Pauli 1-norm; $E_0$: lowest energy of the $(N/2, N/2)$ sector. Benzene (ring6) also has a H\"uckel-basis file with 406 terms and 20 groups.}
+\label{tab:ppppack}
+\begin{tabular}{@{}l l r r r r r r l@{}}
+\toprule
+File & Molecule & $n$ & $L$ & $|c|$ & $G$ & $\lambda$ (eV) & $E_0$ (eV) & Ground state \\
+\midrule
+\texttt{chain2} & ethylene & 4 & 14/6 & 4/2 & 2 & 30.0/7.2 & -26.3679 & singlet \\
+\texttt{chain4} & butadiene & 8 & 48/36 & 8/6 & 3 & 86.2/28.2 & -53.4860 & singlet \\
+\texttt{chain6} & hexatriene & 12 & 98/70 & 11/9 & 3 & 154.2/59.0 & -80.6456 & singlet \\
+\texttt{chain8} & octatetraene & 16 & 164/148 & 14/12 & 3 & 230.0/100.7 & -107.8145 & singlet \\
+\texttt{chain10} & decapentaene & 20 & 246/214 & 17/15 & 3 & 311.6/144.5 & -134.9861 & singlet \\
+\addlinespace[2pt]
+\texttt{ring4} & cyclobutadiene & 8 & 52/28 & 5/3 & 3 & 96.6/27.2 & -52.6282 & singlet \\
+\texttt{ring6} & benzene & 12 & 102/66 & 6/4 & 3 & 172.1/55.5 & -82.5539 & singlet \\
+\texttt{ring8} & [8]annulene & 16 & 168/120 & 7/5 & 3 & 255.4/87.4 & -107.9250 & singlet \\
+\texttt{ring10} & [10]annulene & 20 & 250/190 & 8/6 & 4 & 344.1/128.7 & -136.1753 & singlet \\
+\addlinespace[2pt]
+\texttt{chain4\_hubbard} & butadiene, Hubbard & 8 & 24/16 & 4/3 & 3 & 49.3/26.9 & -49.7517 & singlet \\
+\texttt{ring4\_hubbard} & cyclobutadiene, Hubbard & 8 & 28/20 & 3/2 & 3 & 54.2/31.9 & -49.8731 & singlet \\
+\texttt{chain10\_hubbard} & decapentaene, Hubbard & 20 & 66/46 & 4/3 & 3 & 130.5/74.5 & -125.3258 & singlet \\
+\texttt{ring10\_hubbard} & [10]annulene, Hubbard & 20 & 70/50 & 3/2 & 4 & 135.6/79.6 & -125.9476 & singlet \\
+\addlinespace[2pt]
+\texttt{tmm} & TMM, $D_{3h}$ & 8 & 48/28 & 5/3 & 4 & 87.2/25.9 & -51.1949 & triplet \\
+\texttt{tmm\_1a1} & TMM, $^1A_1$ geometry & 8 & 48/32 & 8/6 & 4 & 86.9/25.9 & -51.1517 & triplet \\
+\texttt{tmm\_1b1} & TMM, $^1B_1$ geometry & 8 & 44/32 & 7/5 & 3 & 82.4/21.4 & -50.1603 & triplet, + singlet \\
+\texttt{m\_xylylene} & $m$-xylylene & 16 & 168/112 & 9/7 & 4 & 259.4/86.0 & -107.4886 & triplet \\
+\addlinespace[2pt]
+\texttt{naphthalene} & naphthalene & 20 & 254/178 & 10/8 & 4 & 371.6/127.6 & -138.3069 & singlet \\
+\texttt{azulene} & azulene & 20 & 254/206 & 15/13 & 4 & 370.4/131.0 & -137.1844 & singlet \\
+\bottomrule
+\end{tabular}
+\end{table}

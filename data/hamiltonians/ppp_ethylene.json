@@ -1,0 +1,121 @@
+{
+ "name": "ppp_ethylene",
+ "family": "pi-electron",
+ "collection": "core",
+ "description": "Pariser-Parr-Pople model of ethylene (2 pi orbitals, 2 electrons, Ohno interaction)",
+ "references": [
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964",
+  "Huckel1931"
+ ],
+ "n_qubits": 4,
+ "constant": 5.625000000000014,
+ "terms": [
+  [
+   2.7975000000000003,
+   "Z0"
+  ],
+  [
+   2.7975000000000003,
+   "Z1"
+  ],
+  [
+   2.7975000000000003,
+   "Z2"
+  ],
+  [
+   2.7975000000000003,
+   "Z3"
+  ],
+  [
+   -1.2,
+   "X0 X1"
+  ],
+  [
+   -1.2,
+   "Y0 Y1"
+  ],
+  [
+   1.9332532442193833,
+   "Z0 Z1"
+  ],
+  [
+   2.7825,
+   "Z0 Z2"
+  ],
+  [
+   1.9332532442193833,
+   "Z0 Z3"
+  ],
+  [
+   1.9332532442193833,
+   "Z1 Z2"
+  ],
+  [
+   2.7825,
+   "Z1 Z3"
+  ],
+  [
+   -1.2,
+   "X2 X3"
+  ],
+  [
+   -1.2,
+   "Y2 Y3"
+  ],
+  [
+   1.9332532442193833,
+   "Z2 Z3"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 4,
+  "n_terms": 14,
+  "one_norm": 29.288012976877532,
+  "max_weight": 2,
+  "mean_weight": 1.7142857142857142,
+  "diagonal_fraction": 0.7142857142857143,
+  "distinct_coefficients": 4,
+  "largest_equal_class": 4,
+  "commuting_groups": 2,
+  "largest_group": 10,
+  "max_group_support": 4,
+  "qwc_groups": 3,
+  "anticommuting_density": 0.26373626373626374,
+  "commutator_weight": 144.25446228901217
+ },
+ "spectrum": {
+  "e_min": -3.3331545721947,
+  "e_max": 30.11301297687755,
+  "spectral_norm": 30.11301297687755,
+  "spectral_norm_traceless": 24.488012976877535,
+  "lambda_over_norm": 1.1960142705139993
+ },
+ "checks": [
+  {
+   "level": "independent",
+   "method": "identical to an OpenFermion construction",
+   "reference": 0.0,
+   "computed": 1.2434497875801753e-14,
+   "error": 1.2434497875801753e-14,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "identical to the PPPToolbox ethylene export",
+   "reference": 0.0,
+   "computed": 4.440892098500626e-16,
+   "error": 4.440892098500626e-16,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+   "reference": -4.8,
+   "computed": -4.8,
+   "error": 0.0,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "name": "toric_code_2x2",
+ "family": "spin",
+ "collection": "core",
+ "description": "Toric code on an 2x2 torus (8 edge qubits)",
+ "references": [
+  "Kitaev2003"
+ ],
+ "n_qubits": 8,
+ "constant": 0.0,
+ "terms": [
+  [
+   -1.0,
+   "X0 X1 X4 X6"
+  ],
+  [
+   -1.0,
+   "X0 X1 X5 X7"
+  ],
+  [
+   -1.0,
+   "Z0 Z2 Z4 Z5"
+  ],
+  [
+   -1.0,
+   "Z0 Z2 Z6 Z7"
+  ],
+  [
+   -1.0,
+   "Z1 Z3 Z4 Z5"
+  ],
+  [
+   -1.0,
+   "Z1 Z3 Z6 Z7"
+  ],
+  [
+   -1.0,
+   "X2 X3 X4 X6"
+  ],
+  [
+   -1.0,
+   "X2 X3 X5 X7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 8,
+  "one_norm": 8.0,
+  "max_weight": 4,
+  "mean_weight": 4.0,
+  "diagonal_fraction": 0.5,
+  "distinct_coefficients": 1,
+  "largest_equal_class": 8,
+  "commuting_groups": 1,
+  "largest_group": 8,
+  "max_group_support": 8,
+  "qwc_groups": 2,
+  "anticommuting_density": 0.0,
+  "commutator_weight": 0.0
+ },
+ "spectrum": {
+  "e_min": -8.00000000000001,
+  "e_max": 8.000000000000002,
+  "spectral_norm": 8.00000000000001,
+  "spectral_norm_traceless": 8.00000000000001,
+  "lambda_over_norm": 0.9999999999999987
+ },
+ "checks": [
+  {
+   "level": "exact",
+   "method": "all stabilizers commute",
+   "reference": null,
+   "computed": null,
+   "error": null,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "E0 = -(stars + plaquettes) (Kitaev 2003)",
+   "reference": -8.0,
+   "computed": -8.00000000000001,
+   "error": 1.0658141036401503e-14,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "name": "hubbard_square_2x2",
+ "family": "lattice-fermion",
+ "collection": "core",
+ "description": "Fermi-Hubbard model, 2x2 lattice, open, t = 1, U = 4",
+ "references": [
+  "Hubbard1963",
+  "LiebWu1968"
+ ],
+ "n_qubits": 8,
+ "constant": 4.0,
+ "terms": [
+  [
+   -1.0,
+   "Z0"
+  ],
+  [
+   -1.0,
+   "Z1"
+  ],
+  [
+   -1.0,
+   "Z2"
+  ],
+  [
+   -1.0,
+   "Z3"
+  ],
+  [
+   -1.0,
+   "Z4"
+  ],
+  [
+   -1.0,
+   "Z5"
+  ],
+  [
+   -1.0,
+   "Z6"
+  ],
+  [
+   -1.0,
+   "Z7"
+  ],
+  [
+   1.0,
+   "Z0 Z1"
+  ],
+  [
+   1.0,
+   "Z2 Z3"
+  ],
+  [
+   1.0,
+   "Z4 Z5"
+  ],
+  [
+   1.0,
+   "Z6 Z7"
+  ],
+  [
+   -0.5,
+   "X0 Z1 X2"
+  ],
+  [
+   -0.5,
+   "Y0 Z1 Y2"
+  ],
+  [
+   -0.5,
+   "X1 Z2 X3"
+  ],
+  [
+   -0.5,
+   "Y1 Z2 Y3"
+  ],
+  [
+   -0.5,
+   "X4 Z5 X6"
+  ],
+  [
+   -0.5,
+   "Y4 Z5 Y6"
+  ],
+  [
+   -0.5,
+   "X5 Z6 X7"
+  ],
+  [
+   -0.5,
+   "Y5 Z6 Y7"
+  ],
+  [
+   -0.5,
+   "X0 Z1 Z2 Z3 X4"
+  ],
+  [
+   -0.5,
+   "Y0 Z1 Z2 Z3 Y4"
+  ],
+  [
+   -0.5,
+   "X1 Z2 Z3 Z4 X5"
+  ],
+  [
+   -0.5,
+   "Y1 Z2 Z3 Z4 Y5"
+  ],
+  [
+   -0.5,
+   "X2 Z3 Z4 Z5 X6"
+  ],
+  [
+   -0.5,
+   "Y2 Z3 Z4 Z5 Y6"
+  ],
+  [
+   -0.5,
+   "X3 Z4 Z5 Z6 X7"
+  ],
+  [
+   -0.5,
+   "Y3 Z4 Z5 Z6 Y7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 28,
+  "one_norm": 20.0,
+  "max_weight": 5,
+  "mean_weight": 2.857142857142857,
+  "diagonal_fraction": 0.42857142857142855,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 16,
+  "commuting_groups": 3,
+  "largest_group": 12,
+  "max_group_support": 8,
+  "qwc_groups": 13,
+  "anticommuting_density": 0.21164021164021163,
+  "commutator_weight": 72.0
+ },
+ "spectrum": {
+  "e_min": -3.418550718873845,
+  "e_max": 16.0,
+  "spectral_norm": 16.0,
+  "spectral_norm_traceless": 12.0,
+  "lambda_over_norm": 1.6666666666666667
+ },
+ "checks": [
+  {
+   "level": "independent",
+   "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "U = 0 limit: free fermions at half filling",
+   "reference": -4.0,
+   "computed": -4.000000000000006,
+   "error": 6.217248937900877e-15,
+   "passed": true
+  }
+ ]
+}

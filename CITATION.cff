@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use hamiltonian-zoo, please cite it as below."
+title: "hamiltonian-zoo: a verified, structure-annotated collection of benchmark qubit Hamiltonians"
+version: 0.3.0
+date-released: 2026-11-29
+license: MIT
+# TODO: authors, repository URL and DOI
+authors:
+  - family-names: "Author"
+    given-names: "One"
+repository-code: "https://github.com/<user>/hamiltonian-zoo"

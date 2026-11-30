@@ -1,0 +1,175 @@
+{
+ "name": "xxz_ring_10",
+ "family": "spin",
+ "collection": "core",
+ "description": "XXZ ring, 10 sites, J = 1, anisotropy 0.5",
+ "references": [
+  "Heisenberg1928",
+  "Bethe1931"
+ ],
+ "n_qubits": 10,
+ "constant": 0.0,
+ "terms": [
+  [
+   1.0,
+   "X0 X1"
+  ],
+  [
+   1.0,
+   "X0 X9"
+  ],
+  [
+   1.0,
+   "Y0 Y1"
+  ],
+  [
+   1.0,
+   "Y0 Y9"
+  ],
+  [
+   0.5,
+   "Z0 Z1"
+  ],
+  [
+   0.5,
+   "Z0 Z9"
+  ],
+  [
+   1.0,
+   "X1 X2"
+  ],
+  [
+   1.0,
+   "Y1 Y2"
+  ],
+  [
+   0.5,
+   "Z1 Z2"
+  ],
+  [
+   1.0,
+   "X2 X3"
+  ],
+  [
+   1.0,
+   "Y2 Y3"
+  ],
+  [
+   0.5,
+   "Z2 Z3"
+  ],
+  [
+   1.0,
+   "X3 X4"
+  ],
+  [
+   1.0,
+   "Y3 Y4"
+  ],
+  [
+   0.5,
+   "Z3 Z4"
+  ],
+  [
+   1.0,
+   "X4 X5"
+  ],
+  [
+   1.0,
+   "Y4 Y5"
+  ],
+  [
+   0.5,
+   "Z4 Z5"
+  ],
+  [
+   1.0,
+   "X5 X6"
+  ],
+  [
+   1.0,
+   "Y5 Y6"
+  ],
+  [
+   0.5,
+   "Z5 Z6"
+  ],
+  [
+   1.0,
+   "X6 X7"
+  ],
+  [
+   1.0,
+   "Y6 Y7"
+  ],
+  [
+   0.5,
+   "Z6 Z7"
+  ],
+  [
+   1.0,
+   "X7 X8"
+  ],
+  [
+   1.0,
+   "Y7 Y8"
+  ],
+  [
+   0.5,
+   "Z7 Z8"
+  ],
+  [
+   1.0,
+   "X8 X9"
+  ],
+  [
+   1.0,
+   "Y8 Y9"
+  ],
+  [
+   0.5,
+   "Z8 Z9"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 10,
+  "n_terms": 30,
+  "one_norm": 25.0,
+  "max_weight": 2,
+  "mean_weight": 2.0,
+  "diagonal_fraction": 0.3333333333333333,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 20,
+  "commuting_groups": 3,
+  "largest_group": 10,
+  "max_group_support": 10,
+  "qwc_groups": 3,
+  "anticommuting_density": 0.13793103448275862,
+  "commutator_weight": 80.0
+ },
+ "spectrum": {
+  "e_min": -15.276131122065724,
+  "e_max": 11.117652985519419,
+  "spectral_norm": 15.276131122065724,
+  "spectral_norm_traceless": 15.276131122065724,
+  "lambda_over_norm": 1.6365400244495518
+ },
+ "checks": [
+  {
+   "level": "exact",
+   "method": "delta = 1 limit equals the Bethe ansatz",
+   "reference": -18.061785417968224,
+   "computed": -18.06178541796814,
+   "error": 8.526512829121202e-14,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "E0(XXX) <= E0 <= E0(XY): dE0/d(delta) = <ZZ> < 0 for the antiferromagnet",
+   "reference": null,
+   "computed": -15.276131122065769,
+   "error": null,
+   "passed": true
+  }
+ ]
+}

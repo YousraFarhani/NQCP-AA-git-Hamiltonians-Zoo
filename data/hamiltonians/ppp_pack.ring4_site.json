@@ -1,0 +1,297 @@
+{
+ "name": "ppp_pack.ring4_site",
+ "family": "pi-electron",
+ "collection": "ppp_pack",
+ "description": "PPP pack v1.1: square cyclobutadiene (annulene ring), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+ "references": [
+  "Schulten1976",
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964"
+ ],
+ "n_qubits": 8,
+ "constant": -33.51000000000012,
+ "terms": [
+  [
+   -1.2951850000000003,
+   "X0 X1"
+  ],
+  [
+   -1.2951849999999998,
+   "X0 Z1 Z2 X3"
+  ],
+  [
+   -1.2951850000000003,
+   "Y0 Y1"
+  ],
+  [
+   -1.2951849999999998,
+   "Y0 Z1 Z2 Y3"
+  ],
+  [
+   2.7975000000000048,
+   "Z0"
+  ],
+  [
+   1.8882783741468683,
+   "Z0 Z1"
+  ],
+  [
+   1.5218819549110714,
+   "Z0 Z2"
+  ],
+  [
+   1.8882783741468683,
+   "Z0 Z3"
+  ],
+  [
+   2.7825,
+   "Z0 Z4"
+  ],
+  [
+   1.8882783741468683,
+   "Z0 Z5"
+  ],
+  [
+   1.5218819549110714,
+   "Z0 Z6"
+  ],
+  [
+   1.8882783741468683,
+   "Z0 Z7"
+  ],
+  [
+   -1.2951849999999998,
+   "X1 X2"
+  ],
+  [
+   -1.2951849999999998,
+   "Y1 Y2"
+  ],
+  [
+   2.797500000000003,
+   "Z1"
+  ],
+  [
+   1.8882783741468683,
+   "Z1 Z2"
+  ],
+  [
+   1.5218819549110714,
+   "Z1 Z3"
+  ],
+  [
+   1.8882783741468683,
+   "Z1 Z4"
+  ],
+  [
+   2.7825,
+   "Z1 Z5"
+  ],
+  [
+   1.8882783741468683,
+   "Z1 Z6"
+  ],
+  [
+   1.5218819549110714,
+   "Z1 Z7"
+  ],
+  [
+   -1.2951850000000003,
+   "X2 X3"
+  ],
+  [
+   -1.2951850000000003,
+   "Y2 Y3"
+  ],
+  [
+   2.7975000000000048,
+   "Z2"
+  ],
+  [
+   1.8882783741468683,
+   "Z2 Z3"
+  ],
+  [
+   1.5218819549110714,
+   "Z2 Z4"
+  ],
+  [
+   1.8882783741468683,
+   "Z2 Z5"
+  ],
+  [
+   2.7825,
+   "Z2 Z6"
+  ],
+  [
+   1.8882783741468683,
+   "Z2 Z7"
+  ],
+  [
+   2.797500000000004,
+   "Z3"
+  ],
+  [
+   1.8882783741468683,
+   "Z3 Z4"
+  ],
+  [
+   1.5218819549110714,
+   "Z3 Z5"
+  ],
+  [
+   1.8882783741468683,
+   "Z3 Z6"
+  ],
+  [
+   2.7825,
+   "Z3 Z7"
+  ],
+  [
+   -1.2951850000000003,
+   "X4 X5"
+  ],
+  [
+   -1.2951849999999998,
+   "X4 Z5 Z6 X7"
+  ],
+  [
+   -1.2951850000000003,
+   "Y4 Y5"
+  ],
+  [
+   -1.2951849999999998,
+   "Y4 Z5 Z6 Y7"
+  ],
+  [
+   2.7975000000000048,
+   "Z4"
+  ],
+  [
+   1.8882783741468683,
+   "Z4 Z5"
+  ],
+  [
+   1.5218819549110714,
+   "Z4 Z6"
+  ],
+  [
+   1.8882783741468683,
+   "Z4 Z7"
+  ],
+  [
+   -1.2951849999999998,
+   "X5 X6"
+  ],
+  [
+   -1.2951849999999998,
+   "Y5 Y6"
+  ],
+  [
+   2.797500000000003,
+   "Z5"
+  ],
+  [
+   1.8882783741468683,
+   "Z5 Z6"
+  ],
+  [
+   1.5218819549110714,
+   "Z5 Z7"
+  ],
+  [
+   -1.2951850000000003,
+   "X6 X7"
+  ],
+  [
+   -1.2951850000000003,
+   "Y6 Y7"
+  ],
+  [
+   2.7975000000000048,
+   "Z6"
+  ],
+  [
+   1.8882783741468683,
+   "Z6 Z7"
+  ],
+  [
+   2.797500000000004,
+   "Z7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 52,
+  "one_norm": 96.62046962563848,
+  "max_weight": 4,
+  "mean_weight": 2.0,
+  "diagonal_fraction": 0.6923076923076923,
+  "distinct_coefficients": 5,
+  "largest_equal_class": 16,
+  "commuting_groups": 3,
+  "largest_group": 36,
+  "max_group_support": 8,
+  "qwc_groups": 5,
+  "anticommuting_density": 0.18099547511312217,
+  "commutator_weight": 1238.088398701679
+ },
+ "spectrum": {
+  "e_min": -53.585971680833765,
+  "e_max": 42.38750962563837,
+  "spectral_norm": 53.585971680833765,
+  "spectral_norm_traceless": 75.89750962563849,
+  "lambda_over_norm": 1.2730387347650163
+ },
+ "checks": [
+  {
+   "level": "consistency",
+   "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+   "reference": 0.0,
+   "computed": 3.8482994568767026e-11,
+   "error": 3.8482994568767026e-11,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+   "reference": 0.0,
+   "computed": 3.126388037344441e-13,
+   "error": 3.126388037344441e-13,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+   "reference": 0.0,
+   "computed": 7.105427357601002e-15,
+   "error": 7.105427357601002e-15,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+   "reference": -52.6281515958,
+   "computed": -52.628151595774916,
+   "error": 2.5082158572331537e-11,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+   "reference": 0.0,
+   "computed": 2.878408622564166e-11,
+   "error": 2.878408622564166e-11,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# format = hamilop/0.4
+# writer = ConjuGate-0.19.0
+# num_qubits = 4
+# units = ev
+# model = chain2
+# bond_lengths = 1.35 1.35
+# source = none
+# U = 11.13
+# alpha = -11.16
+# Z = 1.0
+# hopping = schulten
+# coulomb = ohno
+# num_up = 1
+# num_down = 1
+# orbital_set = site
+# mapping = jordan-wigner
+# mode_order = spin-block
+# shift = 20.995454183788546 -3.8501135459471376
+# num_terms = 6
+# one_norm = 7.2166264540528626
+# reference_ground_energy = -26.367923500985899
+# reference_from = exact
+# sector_dimension = 4
+-20.605113545947134 [] +
+-1.375435 [X0 X1] +
+-1.375435 [Y0 Y1] +
+0.85744322702643139 [Z0 Z2] +
+0.85744322702643139 [Z1 Z3] +
+-1.375435 [X2 X3] +
+-1.375435 [Y2 Y3] +

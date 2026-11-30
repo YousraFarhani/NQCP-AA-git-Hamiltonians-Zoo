@@ -1,0 +1,171 @@
+{
+ "name": "ising_chain_16_h0.5",
+ "family": "spin",
+ "collection": "core",
+ "description": "Transverse-field Ising chain, 16 sites, open, J = 1, h = 0.5",
+ "references": [
+  "Ising1925",
+  "Pfeuty1970"
+ ],
+ "n_qubits": 16,
+ "constant": 0.0,
+ "terms": [
+  [
+   -0.5,
+   "X0"
+  ],
+  [
+   -0.5,
+   "X1"
+  ],
+  [
+   -0.5,
+   "X2"
+  ],
+  [
+   -0.5,
+   "X3"
+  ],
+  [
+   -0.5,
+   "X4"
+  ],
+  [
+   -0.5,
+   "X5"
+  ],
+  [
+   -0.5,
+   "X6"
+  ],
+  [
+   -0.5,
+   "X7"
+  ],
+  [
+   -0.5,
+   "X8"
+  ],
+  [
+   -0.5,
+   "X9"
+  ],
+  [
+   -0.5,
+   "X10"
+  ],
+  [
+   -0.5,
+   "X11"
+  ],
+  [
+   -0.5,
+   "X12"
+  ],
+  [
+   -0.5,
+   "X13"
+  ],
+  [
+   -0.5,
+   "X14"
+  ],
+  [
+   -0.5,
+   "X15"
+  ],
+  [
+   -1.0,
+   "Z0 Z1"
+  ],
+  [
+   -1.0,
+   "Z1 Z2"
+  ],
+  [
+   -1.0,
+   "Z2 Z3"
+  ],
+  [
+   -1.0,
+   "Z3 Z4"
+  ],
+  [
+   -1.0,
+   "Z4 Z5"
+  ],
+  [
+   -1.0,
+   "Z5 Z6"
+  ],
+  [
+   -1.0,
+   "Z6 Z7"
+  ],
+  [
+   -1.0,
+   "Z7 Z8"
+  ],
+  [
+   -1.0,
+   "Z8 Z9"
+  ],
+  [
+   -1.0,
+   "Z9 Z10"
+  ],
+  [
+   -1.0,
+   "Z10 Z11"
+  ],
+  [
+   -1.0,
+   "Z11 Z12"
+  ],
+  [
+   -1.0,
+   "Z12 Z13"
+  ],
+  [
+   -1.0,
+   "Z13 Z14"
+  ],
+  [
+   -1.0,
+   "Z14 Z15"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 16,
+  "n_terms": 31,
+  "one_norm": 23.0,
+  "max_weight": 2,
+  "mean_weight": 1.4838709677419355,
+  "diagonal_fraction": 0.4838709677419355,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 16,
+  "commuting_groups": 2,
+  "largest_group": 16,
+  "max_group_support": 16,
+  "qwc_groups": 2,
+  "anticommuting_density": 0.06451612903225806,
+  "commutator_weight": 30.0
+ },
+ "spectrum": {
+  "e_min": -16.146050955496815,
+  "e_max": 16.14605095549685,
+  "spectral_norm": 16.14605095549685,
+  "spectral_norm_traceless": 16.14605095549685,
+  "lambda_over_norm": 1.424496928901971
+ },
+ "checks": [
+  {
+   "level": "exact",
+   "method": "free fermions (Majorana, Pfeuty 1970)",
+   "reference": -16.146050955496804,
+   "computed": -16.146050955496854,
+   "error": 4.973799150320701e-14,
+   "passed": true
+  }
+ ]
+}

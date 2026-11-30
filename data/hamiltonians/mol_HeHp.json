@@ -1,0 +1,170 @@
+{
+ "name": "mol_HeHp",
+ "family": "ab-initio",
+ "collection": "core",
+ "description": "HeH+, STO-3G, 2 electrons in 2 orbitals",
+ "references": [
+  "Hehre1969",
+  "PySCF2020",
+  "OpenFermion2020",
+  "JordanWigner1928",
+  "Peruzzo2014"
+ ],
+ "n_qubits": 4,
+ "constant": -1.5419759528969692,
+ "terms": [
+  [
+   0.7589136134172096,
+   "Z0"
+  ],
+  [
+   0.7589136134172085,
+   "Z1"
+  ],
+  [
+   0.1914005447350077,
+   "Z2"
+  ],
+  [
+   0.1914005447350077,
+   "Z3"
+  ],
+  [
+   0.04322997146404516,
+   "X0 X2"
+  ],
+  [
+   0.04322997146404516,
+   "Y0 Y2"
+  ],
+  [
+   0.23578727153769477,
+   "Z0 Z1"
+  ],
+  [
+   0.12887693985157744,
+   "Z0 Z2"
+  ],
+  [
+   0.1652864234111151,
+   "Z0 Z3"
+  ],
+  [
+   -0.009234661837974497,
+   "X1 X3"
+  ],
+  [
+   -0.009234661837974497,
+   "Y1 Y3"
+  ],
+  [
+   0.1652864234111151,
+   "Z1 Z2"
+  ],
+  [
+   0.12887693985157744,
+   "Z1 Z3"
+  ],
+  [
+   0.1881590554206458,
+   "Z2 Z3"
+  ],
+  [
+   0.052465570375526516,
+   "X0 Z1 X2"
+  ],
+  [
+   0.052465570375526516,
+   "Y0 Z1 Y2"
+  ],
+  [
+   0.052465570375526516,
+   "X1 Z2 X3"
+  ],
+  [
+   0.052465570375526516,
+   "Y1 Z2 Y3"
+  ],
+  [
+   -0.03640948355953766,
+   "X0 X1 Y2 Y3"
+  ],
+  [
+   0.03640948355953766,
+   "X0 Y1 Y2 X3"
+  ],
+  [
+   -0.009234661837974497,
+   "X0 Z1 X2 Z3"
+  ],
+  [
+   0.03640948355953766,
+   "Y0 X1 X2 Y3"
+  ],
+  [
+   -0.03640948355953766,
+   "Y0 Y1 X2 X3"
+  ],
+  [
+   -0.009234661837974497,
+   "Y0 Z1 Y2 Z3"
+  ],
+  [
+   0.04322997146404516,
+   "Z0 X1 Z2 X3"
+  ],
+  [
+   0.04322997146404516,
+   "Z0 Y1 Z2 Y3"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 4,
+  "n_terms": 26,
+  "one_norm": 3.478260118736494,
+  "max_weight": 4,
+  "mean_weight": 2.6153846153846154,
+  "diagonal_fraction": 0.38461538461538464,
+  "distinct_coefficients": 10,
+  "largest_equal_class": 4,
+  "commuting_groups": 3,
+  "largest_group": 10,
+  "max_group_support": 4,
+  "qwc_groups": 9,
+  "anticommuting_density": 0.41846153846153844,
+  "commutator_weight": 2.0898833506191195
+ },
+ "spectrum": {
+  "e_min": -3.0134857192955553,
+  "e_max": 1.3709254168911902,
+  "spectral_norm": 3.0134857192955553,
+  "spectral_norm_traceless": 2.9129013697881594,
+  "lambda_over_norm": 1.194087844790107
+ },
+ "checks": [
+  {
+   "level": "independent",
+   "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+   "reference": 0.0,
+   "computed": 8.881784197001252e-16,
+   "error": 8.881784197001252e-16,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+   "reference": -2.841382489828413,
+   "computed": -2.8413824898284172,
+   "error": 4.440892098500626e-15,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+   "reference": -2.8510240299774203,
+   "computed": -2.851024029977424,
+   "error": 3.552713678800501e-15,
+   "passed": true
+  }
+ ]
+}

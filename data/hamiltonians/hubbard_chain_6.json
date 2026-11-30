@@ -1,0 +1,207 @@
+{
+ "name": "hubbard_chain_6",
+ "family": "lattice-fermion",
+ "collection": "core",
+ "description": "Fermi-Hubbard model, 6 chain, open, t = 1, U = 4",
+ "references": [
+  "Hubbard1963",
+  "LiebWu1968"
+ ],
+ "n_qubits": 12,
+ "constant": 6.0,
+ "terms": [
+  [
+   -1.0,
+   "Z0"
+  ],
+  [
+   -1.0,
+   "Z1"
+  ],
+  [
+   -1.0,
+   "Z2"
+  ],
+  [
+   -1.0,
+   "Z3"
+  ],
+  [
+   -1.0,
+   "Z4"
+  ],
+  [
+   -1.0,
+   "Z5"
+  ],
+  [
+   -1.0,
+   "Z6"
+  ],
+  [
+   -1.0,
+   "Z7"
+  ],
+  [
+   -1.0,
+   "Z8"
+  ],
+  [
+   -1.0,
+   "Z9"
+  ],
+  [
+   -1.0,
+   "Z10"
+  ],
+  [
+   -1.0,
+   "Z11"
+  ],
+  [
+   1.0,
+   "Z0 Z1"
+  ],
+  [
+   1.0,
+   "Z2 Z3"
+  ],
+  [
+   1.0,
+   "Z4 Z5"
+  ],
+  [
+   1.0,
+   "Z6 Z7"
+  ],
+  [
+   1.0,
+   "Z8 Z9"
+  ],
+  [
+   1.0,
+   "Z10 Z11"
+  ],
+  [
+   -0.5,
+   "X0 Z1 X2"
+  ],
+  [
+   -0.5,
+   "Y0 Z1 Y2"
+  ],
+  [
+   -0.5,
+   "X1 Z2 X3"
+  ],
+  [
+   -0.5,
+   "Y1 Z2 Y3"
+  ],
+  [
+   -0.5,
+   "X2 Z3 X4"
+  ],
+  [
+   -0.5,
+   "Y2 Z3 Y4"
+  ],
+  [
+   -0.5,
+   "X3 Z4 X5"
+  ],
+  [
+   -0.5,
+   "Y3 Z4 Y5"
+  ],
+  [
+   -0.5,
+   "X4 Z5 X6"
+  ],
+  [
+   -0.5,
+   "Y4 Z5 Y6"
+  ],
+  [
+   -0.5,
+   "X5 Z6 X7"
+  ],
+  [
+   -0.5,
+   "Y5 Z6 Y7"
+  ],
+  [
+   -0.5,
+   "X6 Z7 X8"
+  ],
+  [
+   -0.5,
+   "Y6 Z7 Y8"
+  ],
+  [
+   -0.5,
+   "X7 Z8 X9"
+  ],
+  [
+   -0.5,
+   "Y7 Z8 Y9"
+  ],
+  [
+   -0.5,
+   "X8 Z9 X10"
+  ],
+  [
+   -0.5,
+   "Y8 Z9 Y10"
+  ],
+  [
+   -0.5,
+   "X9 Z10 X11"
+  ],
+  [
+   -0.5,
+   "Y9 Z10 Y11"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 12,
+  "n_terms": 38,
+  "one_norm": 28.0,
+  "max_weight": 3,
+  "mean_weight": 2.210526315789474,
+  "diagonal_fraction": 0.47368421052631576,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 20,
+  "commuting_groups": 3,
+  "largest_group": 18,
+  "max_group_support": 12,
+  "qwc_groups": 5,
+  "anticommuting_density": 0.13655761024182078,
+  "commutator_weight": 88.0
+ },
+ "spectrum": {
+  "e_min": -4.422071147758766,
+  "e_max": 24.0,
+  "spectral_norm": 24.0,
+  "spectral_norm_traceless": 18.0,
+  "lambda_over_norm": 1.5555555555555556
+ },
+ "checks": [
+  {
+   "level": "independent",
+   "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "U = 0 limit: free fermions at half filling",
+   "reference": -6.987918414869869,
+   "computed": -6.987918414869875,
+   "error": 6.217248937900877e-15,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "name": "ppp_pack.chain4_hubbard_site",
+ "family": "pi-electron",
+ "collection": "ppp_pack",
+ "description": "PPP pack v1.1: butadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+ "references": [
+  "Schulten1976",
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964"
+ ],
+ "n_qubits": 8,
+ "constant": -33.51,
+ "terms": [
+  [
+   -1.375435,
+   "X0 X1"
+  ],
+  [
+   -1.375435,
+   "Y0 Y1"
+  ],
+  [
+   2.7974999999999994,
+   "Z0"
+  ],
+  [
+   2.7825,
+   "Z0 Z4"
+  ],
+  [
+   -1.1988850000000002,
+   "X1 X2"
+  ],
+  [
+   -1.1988850000000002,
+   "Y1 Y2"
+  ],
+  [
+   2.7974999999999994,
+   "Z1"
+  ],
+  [
+   2.7825,
+   "Z1 Z5"
+  ],
+  [
+   -1.3754349999999995,
+   "X2 X3"
+  ],
+  [
+   -1.3754349999999995,
+   "Y2 Y3"
+  ],
+  [
+   2.7974999999999994,
+   "Z2"
+  ],
+  [
+   2.7825,
+   "Z2 Z6"
+  ],
+  [
+   2.7974999999999994,
+   "Z3"
+  ],
+  [
+   2.7825,
+   "Z3 Z7"
+  ],
+  [
+   -1.375435,
+   "X4 X5"
+  ],
+  [
+   -1.375435,
+   "Y4 Y5"
+  ],
+  [
+   2.7974999999999994,
+   "Z4"
+  ],
+  [
+   -1.1988850000000002,
+   "X5 X6"
+  ],
+  [
+   -1.1988850000000002,
+   "Y5 Y6"
+  ],
+  [
+   2.7974999999999994,
+   "Z5"
+  ],
+  [
+   -1.3754349999999995,
+   "X6 X7"
+  ],
+  [
+   -1.3754349999999995,
+   "Y6 Y7"
+  ],
+  [
+   2.7974999999999994,
+   "Z6"
+  ],
+  [
+   2.7974999999999994,
+   "Z7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 24,
+  "one_norm": 49.30901999999999,
+  "max_weight": 2,
+  "mean_weight": 1.6666666666666667,
+  "diagonal_fraction": 0.5,
+  "distinct_coefficients": 4,
+  "largest_equal_class": 8,
+  "commuting_groups": 3,
+  "largest_group": 12,
+  "max_group_support": 8,
+  "qwc_groups": 3,
+  "anticommuting_density": 0.2028985507246377,
+  "commutator_weight": 379.01794063959994
+ },
+ "spectrum": {
+  "e_min": -51.56445724143718,
+  "e_max": -7.105427357601002e-15,
+  "spectral_norm": 51.56445724143718,
+  "spectral_norm_traceless": 33.50999999999999,
+  "lambda_over_norm": 1.471471799462847
+ },
+ "checks": [
+  {
+   "level": "consistency",
+   "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+   "reference": 0.0,
+   "computed": 7.105427357601002e-15,
+   "error": 7.105427357601002e-15,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+   "reference": 0.0,
+   "computed": 1.4210854715202004e-14,
+   "error": 1.4210854715202004e-14,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+   "reference": -49.7516698922,
+   "computed": -49.751669892205896,
+   "error": 5.8975047068088315e-12,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+   "reference": 0.0,
+   "computed": 5.8975047068088315e-12,
+   "error": 5.8975047068088315e-12,
+   "passed": true
+  }
+ ]
+}

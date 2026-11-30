@@ -1,0 +1,6867 @@
+[
+ {
+  "name": "mol_HeHp",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "HeH+, STO-3G, 2 electrons in 2 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928",
+   "Peruzzo2014"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 26,
+   "one_norm": 3.478260118736494,
+   "max_weight": 4,
+   "mean_weight": 2.6153846153846154,
+   "diagonal_fraction": 0.38461538461538464,
+   "distinct_coefficients": 10,
+   "largest_equal_class": 4,
+   "commuting_groups": 3,
+   "largest_group": 10,
+   "max_group_support": 4,
+   "qwc_groups": 9,
+   "anticommuting_density": 0.41846153846153844,
+   "commutator_weight": 2.0898833506191195
+  },
+  "spectrum": {
+   "e_min": -3.0134857192955553,
+   "e_max": 1.3709254168911902,
+   "spectral_norm": 3.0134857192955553,
+   "spectral_norm_traceless": 2.9129013697881594,
+   "lambda_over_norm": 1.194087844790107
+  },
+  "trotter": {
+   "t": 0.9032080828765049,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.17622517613427008,
+    0.08468149709988784,
+    0.04184502784963301,
+    0.020838437242771356,
+    0.01040302722109296,
+    0.005198064287239792
+   ],
+   "second_order": [
+    0.03114000646946802,
+    0.0073065530615921285,
+    0.0017995625949229418,
+    0.0004482380397604267,
+    0.00011195682490000835,
+    2.798279777095352e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 4.440892098500626e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 8.881784197001252e-16,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -2.841382489828413,
+    "computed": -2.8413824898284172,
+    "error": 4.440892098500626e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -2.8510240299774203,
+    "computed": -2.851024029977424,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_H2",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "H2, STO-3G, 2 electrons in 2 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 14,
+   "one_norm": 1.88505049285131,
+   "max_weight": 4,
+   "mean_weight": 2.2857142857142856,
+   "diagonal_fraction": 0.7142857142857143,
+   "distinct_coefficients": 7,
+   "largest_equal_class": 4,
+   "commuting_groups": 2,
+   "largest_group": 10,
+   "max_group_support": 4,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.17582417582417584,
+   "commutator_weight": 0.28569932680075294
+  },
+  "spectrum": {
+   "e_min": -1.1372701746609017,
+   "e_max": 0.9201067191670371,
+   "spectral_norm": 1.1372701746609017,
+   "spectral_norm_traceless": 1.0384062053254437,
+   "lambda_over_norm": 1.8153305355687106
+  },
+  "trotter": {
+   "t": 1.6665827602516095,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.32312668867616096,
+    0.1475538550800296,
+    0.07226742741451406,
+    0.03595160263286964,
+    0.017953236051786576,
+    0.008973803522223824
+   ],
+   "second_order": [
+    0.08624215401093137,
+    0.01848713664693585,
+    0.004457169699736682,
+    0.0011043808054427816,
+    0.00027548142488564154,
+    6.883208353704705e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 1.1102230246251565e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.1102230246251565e-16,
+    "error": 1.1102230246251565e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -1.1166843870853405,
+    "computed": -1.11668438708534,
+    "error": 4.440892098500626e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -1.137270174660903,
+    "computed": -1.137270174660902,
+    "error": 1.1102230246251565e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_H4",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "H4, STO-3G, 4 electrons in 4 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 184,
+   "one_norm": 7.656960844106985,
+   "max_weight": 8,
+   "mean_weight": 4.608695652173913,
+   "diagonal_fraction": 0.1956521739130435,
+   "distinct_coefficients": 50,
+   "largest_equal_class": 8,
+   "commuting_groups": 10,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 69,
+   "anticommuting_density": 0.42860536944642436,
+   "commutator_weight": 17.190418502475435
+  },
+  "spectrum": {
+   "e_min": -2.180316614323857,
+   "e_max": 3.5227349694720624,
+   "spectral_norm": 3.5227349694720624,
+   "spectral_norm_traceless": 3.5815675808356966,
+   "lambda_over_norm": 2.137879761107388
+  },
+  "trotter": {
+   "t": 0.41029237546743524,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.05398304456170254,
+    0.026794731604241583,
+    0.013368705846815276,
+    0.006679691880269583,
+    0.003338991799375164,
+    0.001669321197116752
+   ],
+   "second_order": [
+    0.003931234093168585,
+    0.0009666420230700209,
+    0.0002406822774097897,
+    6.0109915790238466e-05,
+    1.5023695624592205e-05,
+    3.7556875657546856e-06
+   ],
+   "groups": 10
+  },
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 5.329070518200751e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.1657341758564144e-15,
+    "error": 1.1657341758564144e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -2.124259738972778,
+    "computed": -2.1242597389727833,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -2.180316614323861,
+    "computed": -2.180316614323862,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_H6",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "H6, STO-3G, 6 electrons in 6 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 918,
+   "one_norm": 17.647380901648514,
+   "max_weight": 12,
+   "mean_weight": 6.431372549019608,
+   "diagonal_fraction": 0.08496732026143791,
+   "distinct_coefficients": 201,
+   "largest_equal_class": 8,
+   "commuting_groups": 37,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 312,
+   "anticommuting_density": 0.3924134539311908,
+   "commutator_weight": 98.80209968341322
+  },
+  "spectrum": {
+   "e_min": -3.23606627989234,
+   "e_max": 5.851093321129213,
+   "spectral_norm": 5.851093321129213,
+   "spectral_norm_traceless": 6.175934857191942,
+   "lambda_over_norm": 2.8574428503075855
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 1.0658141036401503e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -3.135532213966318,
+    "computed": -3.1355322139663206,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -3.236066279892345,
+    "computed": -3.2360662798923343,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_LiH",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "LiH, STO-3G, 4 electrons in 6 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 630,
+   "one_norm": 12.34244427401857,
+   "max_weight": 12,
+   "mean_weight": 6.171428571428572,
+   "diagonal_fraction": 0.12380952380952381,
+   "distinct_coefficients": 121,
+   "largest_equal_class": 16,
+   "commuting_groups": 39,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 177,
+   "anticommuting_density": 0.38494965553789084,
+   "commutator_weight": 17.682873720488402
+  },
+  "spectrum": {
+   "e_min": -7.882401932290196,
+   "e_max": 1.8837495522302654,
+   "spectral_norm": 7.882401932290196,
+   "spectral_norm_traceless": 6.018035252440363,
+   "lambda_over_norm": 2.0509092679398324
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 3.4638958368304884e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 3.3306690738754696e-15,
+    "error": 3.3306690738754696e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -7.8620238601271195,
+    "computed": -7.862023860127086,
+    "error": 3.375077994860476e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -7.882401932290221,
+    "computed": -7.882401932290186,
+    "error": 3.4638958368304884e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_BeH2",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "BeH2, STO-3G, 6 electrons in 7 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 14,
+   "n_terms": 665,
+   "one_norm": 21.51655265085193,
+   "max_weight": 14,
+   "mean_weight": 6.875187969924812,
+   "diagonal_fraction": 0.15789473684210525,
+   "distinct_coefficients": 138,
+   "largest_equal_class": 16,
+   "commuting_groups": 36,
+   "largest_group": 105,
+   "max_group_support": 14,
+   "qwc_groups": 215,
+   "anticommuting_density": 0.35514086420871455,
+   "commutator_weight": 57.70885984256144
+  },
+  "spectrum": {
+   "e_min": -15.595182356661738,
+   "e_max": 3.3921616084615542,
+   "spectral_norm": 15.595182356661738,
+   "spectral_norm_traceless": 12.095325257987776,
+   "lambda_over_norm": 1.7789147618533332
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 1.1368683772161603e-13,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 2.67841304690819e-15,
+    "error": 2.67841304690819e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -15.560334935987179,
+    "computed": -15.560334935987171,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -15.595182356661617,
+    "computed": -15.59518235666173,
+    "error": 1.1368683772161603e-13,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_H2O",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "H2O, STO-3G, 10 electrons in 7 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 14,
+   "n_terms": 1085,
+   "one_norm": 71.99849399238764,
+   "max_weight": 14,
+   "mean_weight": 7.063594470046083,
+   "diagonal_fraction": 0.0967741935483871,
+   "distinct_coefficients": 245,
+   "largest_equal_class": 8,
+   "commuting_groups": 51,
+   "largest_group": 105,
+   "max_group_support": 14,
+   "qwc_groups": 345,
+   "anticommuting_density": 0.3639974832928053,
+   "commutator_weight": 411.06285198939986
+  },
+  "spectrum": {
+   "e_min": -75.01247644145555,
+   "e_max": 9.192571085976907,
+   "spectral_norm": 75.01247644145555,
+   "spectral_norm_traceless": 55.61381232448418,
+   "lambda_over_norm": 1.2946153299526644
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 6.110667527536862e-13,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 1.5987211554602254e-14,
+    "error": 1.5987211554602254e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -74.96296748333049,
+    "computed": -74.96296748333013,
+    "error": 3.552713678800501e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -75.01247644145482,
+    "computed": -75.01247644145543,
+    "error": 6.110667527536862e-13,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_NH3",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "NH3, STO-3G, 10 electrons in 8 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 3096,
+   "one_norm": 66.10425969808556,
+   "max_weight": 16,
+   "mean_weight": 8.11111111111111,
+   "diagonal_fraction": 0.04392764857881137,
+   "distinct_coefficients": 613,
+   "largest_equal_class": 40,
+   "commuting_groups": 105,
+   "largest_group": 136,
+   "max_group_support": 16,
+   "qwc_groups": 1029,
+   "anticommuting_density": 0.33905148338780977,
+   "commutator_weight": 454.9759568292383
+  },
+  "spectrum": {
+   "e_min": -55.52040162025698,
+   "e_max": 11.91531152018695,
+   "spectral_norm": 55.52040162025698,
+   "spectral_norm_traceless": 45.96724920109186,
+   "lambda_over_norm": 1.4380729942942807
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 8.323767447012783e-08,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+    "reference": 0.0,
+    "computed": 8.323767447012783e-08,
+    "error": 8.323767447012783e-08,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -55.45454071376642,
+    "computed": -55.45454071376661,
+    "error": 1.9184653865522705e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -55.520401620255214,
+    "computed": -55.520401620256905,
+    "error": 1.6910917111090384e-12,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_CH4",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "CH4, STO-3G, 10 electrons in 9 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 18,
+   "n_terms": 6891,
+   "one_norm": 68.54265182438782,
+   "max_weight": 18,
+   "mean_weight": 8.800464373820926,
+   "diagonal_fraction": 0.024814976055724858,
+   "distinct_coefficients": 994,
+   "largest_equal_class": 24,
+   "commuting_groups": 197,
+   "largest_group": 171,
+   "max_group_support": 18,
+   "qwc_groups": 2337,
+   "anticommuting_density": 0.3243389971016654,
+   "commutator_weight": 731.1850343081289
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 8.526512829121202e-13,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -39.72680917154475,
+    "computed": -39.72680917154442,
+    "error": 3.339550858072471e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -39.805685294061966,
+    "computed": -39.80568529406282,
+    "error": 8.526512829121202e-13,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "mol_N2",
+  "family": "ab-initio",
+  "collection": "core",
+  "description": "N2, STO-3G, 14 electrons in 10 orbitals",
+  "references": [
+   "Hehre1969",
+   "PySCF2020",
+   "OpenFermion2020",
+   "JordanWigner1928"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "dense"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 3154,
+   "one_norm": 118.62032833167326,
+   "max_weight": 20,
+   "mean_weight": 9.570069752694991,
+   "diagonal_fraction": 0.06658211794546608,
+   "distinct_coefficients": 407,
+   "largest_equal_class": 204,
+   "commuting_groups": 90,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 1280,
+   "anticommuting_density": 0.29214358560990417,
+   "commutator_weight": 1523.4800564072268
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "PySCF FCI and HF",
+  "verified": true,
+  "max_deviation": 1.9610979506978765e-12,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+    "reference": -107.49589330783441,
+    "computed": -107.49589330783245,
+    "error": 1.9610979506978765e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+    "reference": -107.65282873057744,
+    "computed": -107.6528287305772,
+    "error": 2.4158453015843406e-13,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_ethylene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of ethylene (2 pi orbitals, 2 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 14,
+   "one_norm": 29.288012976877532,
+   "max_weight": 2,
+   "mean_weight": 1.7142857142857142,
+   "diagonal_fraction": 0.7142857142857143,
+   "distinct_coefficients": 4,
+   "largest_equal_class": 4,
+   "commuting_groups": 2,
+   "largest_group": 10,
+   "max_group_support": 4,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.26373626373626374,
+   "commutator_weight": 144.25446228901217
+  },
+  "spectrum": {
+   "e_min": -3.3331545721947,
+   "e_max": 30.11301297687755,
+   "spectral_norm": 30.11301297687755,
+   "spectral_norm_traceless": 24.488012976877535,
+   "lambda_over_norm": 1.1960142705139993
+  },
+  "trotter": {
+   "t": 0.10726547601812508,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.09073905197585148,
+    0.044794003287058744,
+    0.022326125106006737,
+    0.011154236217986358,
+    0.005576015855337146,
+    0.0027878701784067486
+   ],
+   "second_order": [
+    0.01588061509626468,
+    0.0039118458756313874,
+    0.0009743611381629335,
+    0.00024336595645132921,
+    6.082747945168652e-05,
+    1.520599443132641e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "independent",
+  "check_summary": "PPPToolbox export; H\u00fcckel",
+  "verified": true,
+  "max_deviation": 1.2434497875801753e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "identical to the PPPToolbox ethylene export",
+    "reference": 0.0,
+    "computed": 4.440892098500626e-16,
+    "error": 4.440892098500626e-16,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -4.8,
+    "computed": -4.8,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_allyl",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of allyl (3 pi orbitals, 3 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 6,
+   "n_terms": 29,
+   "one_norm": 55.0772139542734,
+   "max_weight": 2,
+   "mean_weight": 1.793103448275862,
+   "diagonal_fraction": 0.7241379310344828,
+   "distinct_coefficients": 5,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 21,
+   "max_group_support": 6,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.20689655172413793,
+   "commutator_weight": 421.10125396102455
+  },
+  "spectrum": {
+   "e_min": -5.97343161489347,
+   "e_max": 53.91471395427337,
+   "spectral_norm": 53.91471395427337,
+   "spectral_norm_traceless": 45.47721395427339,
+   "lambda_over_norm": 1.211094725583952
+  },
+  "trotter": {
+   "t": 0.05703978883532542,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.040229767495319396,
+    0.020042178159089093,
+    0.010010414638069643,
+    0.005003414839411027,
+    0.0025013654990173996,
+    0.0012506103520664895
+   ],
+   "second_order": [
+    0.0038669006257345422,
+    0.0009614394729021319,
+    0.00024003267112436915,
+    5.9987766716412487e-05,
+    1.4995667372142232e-05,
+    3.748837210548208e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "OpenFermion; H\u00fcckel limit",
+  "verified": true,
+  "max_deviation": 1.9539925233402755e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.9539925233402755e-14,
+    "error": 1.9539925233402755e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -6.788225099390856,
+    "computed": -6.788225099390855,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_butadiene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of butadiene (4 pi orbitals, 4 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 48,
+   "one_norm": 84.84984711161877,
+   "max_weight": 2,
+   "mean_weight": 1.8333333333333333,
+   "diagonal_fraction": 0.75,
+   "distinct_coefficients": 7,
+   "largest_equal_class": 12,
+   "commuting_groups": 3,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.15602836879432624,
+   "commutator_weight": 784.6384896373975
+  },
+  "spectrum": {
+   "e_min": -8.039341994428359,
+   "e_max": 81.69984711161882,
+   "spectral_norm": 81.69984711161882,
+   "spectral_norm_traceless": 70.44984711161875,
+   "lambda_over_norm": 1.204400727473334
+  },
+  "trotter": {
+   "t": 0.03702531896677518,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.027632002177161625,
+    0.013725978098490169,
+    0.006843173217035904,
+    0.0034169599466972703,
+    0.001707363736594424,
+    0.0008534078347444591
+   ],
+   "second_order": [
+    0.0016510784436033475,
+    0.000411840617115772,
+    0.00010290235539089301,
+    2.5721980505607574e-05,
+    6.430269668570905e-06,
+    1.60755332699199e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "OpenFermion; H\u00fcckel limit",
+  "verified": true,
+  "max_deviation": 6.394884621840902e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 6.394884621840902e-14,
+    "error": 6.394884621840902e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -10.73312629199899,
+    "computed": -10.733126291999,
+    "error": 8.881784197001252e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_cyclobutadiene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of cyclobutadiene (4 pi orbitals, 4 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 52,
+   "one_norm": 94.22917528885586,
+   "max_weight": 4,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.6923076923076923,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.18099547511312217,
+   "commutator_weight": 1129.4093482105395
+  },
+  "spectrum": {
+   "e_min": -8.115597426589114,
+   "e_max": 86.27917528885582,
+   "spectral_norm": 86.27917528885582,
+   "spectral_norm_traceless": 75.02917528885582,
+   "lambda_over_norm": 1.2559004537379186
+  },
+  "trotter": {
+   "t": 0.03333991456424577,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.02575493187151136,
+    0.012855762146016185,
+    0.006425202904190676,
+    0.003212268315991164,
+    0.001606092590113833,
+    0.0008030410999489355
+   ],
+   "second_order": [
+    0.0016573684778270403,
+    0.0004132594868164793,
+    0.00010324746851444094,
+    2.5807658497742373e-05,
+    6.451651648540877e-06,
+    1.6128964768860858e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "OpenFermion; H\u00fcckel limit",
+  "verified": true,
+  "max_deviation": 1.7763568394002505e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-14,
+    "error": 1.7763568394002505e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -9.600000000000003,
+    "computed": -9.600000000000003,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_hexatriene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of hexatriene (6 pi orbitals, 6 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 98,
+   "one_norm": 152.08645899192248,
+   "max_weight": 2,
+   "mean_weight": 1.8775510204081634,
+   "diagonal_fraction": 0.7959183673469388,
+   "distinct_coefficients": 10,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.09593940669051125,
+   "commutator_weight": 1684.7548505524949
+  },
+  "spectrum": {
+   "e_min": -13.044542910370067,
+   "e_max": 144.96145899192254,
+   "spectral_norm": 144.96145899192254,
+   "spectral_norm_traceless": 128.08645899192248,
+   "lambda_over_norm": 1.187373436574693
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "OpenFermion; H\u00fcckel limit",
+  "verified": true,
+  "max_deviation": 4.618527782440651e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 4.618527782440651e-14,
+    "error": 4.618527782440651e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -16.771004195687684,
+    "computed": -16.771004195687702,
+    "error": 1.7763568394002505e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_benzene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of benzene (6 pi orbitals, 6 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 102,
+   "one_norm": 169.81787180852598,
+   "max_weight": 6,
+   "mean_weight": 2.0392156862745097,
+   "diagonal_fraction": 0.7647058823529411,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 24,
+   "commuting_groups": 3,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.10716365754222482,
+   "commutator_weight": 2236.8614700219814
+  },
+  "spectrum": {
+   "e_min": -13.941471072938846,
+   "e_max": 157.89287180852622,
+   "spectral_norm": 157.89287180852622,
+   "spectral_norm_traceless": 141.01787180852594,
+   "lambda_over_norm": 1.2042294329835348
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "H\u00fcckel $6\\alpha+8\\beta$; OpenFermion",
+  "verified": true,
+  "max_deviation": 2.984279490192421e-13,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 2.984279490192421e-13,
+    "error": 2.984279490192421e-13,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -19.200000000000003,
+    "computed": -19.199999999999967,
+    "error": 3.552713678800501e-14,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel benzene pi energy 6 alpha + 8 beta (beta = -2.4 eV)",
+    "reference": -19.2,
+    "computed": -19.199999999999967,
+    "error": 3.197442310920451e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_naphthalene",
+  "family": "pi-electron",
+  "collection": "core",
+  "description": "Pariser-Parr-Pople model of naphthalene (10 pi orbitals, 10 electrons, Ohno interaction)",
+  "references": [
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Huckel1931"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "long-range"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 254,
+   "one_norm": 367.38806821442495,
+   "max_weight": 8,
+   "mean_weight": 2.141732283464567,
+   "diagonal_fraction": 0.8267716535433071,
+   "distinct_coefficients": 10,
+   "largest_equal_class": 56,
+   "commuting_groups": 4,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 9,
+   "anticommuting_density": 0.05377983878497401,
+   "commutator_weight": 5880.891007104466
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "OpenFermion; H\u00fcckel limit",
+  "verified": true,
+  "max_deviation": 1.623590151211829e-12,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to an OpenFermion construction",
+    "reference": 0.0,
+    "computed": 1.623590151211829e-12,
+    "error": 1.623590151211829e-12,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "Hueckel limit (U = 0) equals the filled Hueckel orbitals",
+    "reference": -32.83977241422615,
+    "computed": -32.839772414226445,
+    "error": 2.984279490192421e-13,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "hubbard_dimer",
+  "family": "lattice-fermion",
+  "collection": "core",
+  "description": "Hubbard dimer, t = 1, U = 4, half filling",
+  "references": [
+   "Hubbard1963"
+  ],
+  "tags": [
+   "Jordan-Wigner"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 10,
+   "one_norm": 8.0,
+   "max_weight": 3,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.6,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 6,
+   "commuting_groups": 2,
+   "largest_group": 6,
+   "max_group_support": 4,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.35555555555555557,
+   "commutator_weight": 16.0
+  },
+  "spectrum": {
+   "e_min": -1.0,
+   "e_max": 8.0,
+   "spectral_norm": 8.0,
+   "spectral_norm_traceless": 6.0,
+   "lambda_over_norm": 1.3333333333333333
+  },
+  "trotter": {
+   "t": 0.39269908169872414,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.5374216485618977,
+    0.2539186784643525,
+    0.12504373452232748,
+    0.06228174740756532,
+    0.031110847399801956,
+    0.015551670130147521
+   ],
+   "second_order": [
+    0.16243201064316304,
+    0.038224866564417544,
+    0.00939763337159339,
+    0.002339413886361903,
+    0.0005842277562459602,
+    0.000146017816151144
+   ],
+   "groups": 2
+  },
+  "check_level": "exact",
+  "check_summary": "closed form",
+  "verified": true,
+  "max_deviation": 1.1102230246251565e-16,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Hubbard dimer: (U - sqrt(U^2 + 16 t^2)) / 2",
+    "reference": -0.8284271247461903,
+    "computed": -0.8284271247461902,
+    "error": 1.1102230246251565e-16,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "hubbard_chain_6",
+  "family": "lattice-fermion",
+  "collection": "core",
+  "description": "Fermi-Hubbard model, 6 chain, open, t = 1, U = 4",
+  "references": [
+   "Hubbard1963",
+   "LiebWu1968"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "1D"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 38,
+   "one_norm": 28.0,
+   "max_weight": 3,
+   "mean_weight": 2.210526315789474,
+   "diagonal_fraction": 0.47368421052631576,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 18,
+   "max_group_support": 12,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.13655761024182078,
+   "commutator_weight": 88.0
+  },
+  "spectrum": {
+   "e_min": -4.422071147758766,
+   "e_max": 24.0,
+   "spectral_norm": 24.0,
+   "spectral_norm_traceless": 18.0,
+   "lambda_over_norm": 1.5555555555555556
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "OpenFermion; $U=0$ limit",
+  "verified": true,
+  "max_deviation": 6.217248937900877e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -6.987918414869869,
+    "computed": -6.987918414869875,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "hubbard_square_2x2",
+  "family": "lattice-fermion",
+  "collection": "core",
+  "description": "Fermi-Hubbard model, 2x2 lattice, open, t = 1, U = 4",
+  "references": [
+   "Hubbard1963",
+   "LiebWu1968"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "2D"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 28,
+   "one_norm": 20.0,
+   "max_weight": 5,
+   "mean_weight": 2.857142857142857,
+   "diagonal_fraction": 0.42857142857142855,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 12,
+   "max_group_support": 8,
+   "qwc_groups": 13,
+   "anticommuting_density": 0.21164021164021163,
+   "commutator_weight": 72.0
+  },
+  "spectrum": {
+   "e_min": -3.418550718873845,
+   "e_max": 16.0,
+   "spectral_norm": 16.0,
+   "spectral_norm_traceless": 12.0,
+   "lambda_over_norm": 1.6666666666666667
+  },
+  "trotter": {
+   "t": 0.15707963267948966,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.19144942559608752,
+    0.09467285888135489,
+    0.04720659492438608,
+    0.02358713903833726,
+    0.011791546372265432,
+    0.005895518201859255
+   ],
+   "second_order": [
+    0.031509561535448774,
+    0.007748197399260686,
+    0.0019289870168191663,
+    0.00048174316603812045,
+    0.00012040432250684825,
+    3.009911392518827e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "OpenFermion; $U=0$ limit",
+  "verified": true,
+  "max_deviation": 6.217248937900877e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -4.0,
+    "computed": -4.000000000000006,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "hubbard_ladder_3x2",
+  "family": "lattice-fermion",
+  "collection": "core",
+  "description": "Fermi-Hubbard model, 3x2 lattice, open, t = 1, U = 4",
+  "references": [
+   "Hubbard1963",
+   "LiebWu1968"
+  ],
+  "tags": [
+   "Jordan-Wigner",
+   "2D"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 46,
+   "one_norm": 32.0,
+   "max_weight": 7,
+   "mean_weight": 3.391304347826087,
+   "diagonal_fraction": 0.391304347826087,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 28,
+   "commuting_groups": 4,
+   "largest_group": 18,
+   "max_group_support": 12,
+   "qwc_groups": 17,
+   "anticommuting_density": 0.1468599033816425,
+   "commutator_weight": 132.0
+  },
+  "spectrum": {
+   "e_min": -5.175682936794312,
+   "e_max": 24.0,
+   "spectral_norm": 24.0,
+   "spectral_norm_traceless": 18.0,
+   "lambda_over_norm": 1.7777777777777777
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "OpenFermion; $U=0$ limit",
+  "verified": true,
+  "max_deviation": 9.769962616701378e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "identical to OpenFermion fermi_hubbard + jordan_wigner",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "U = 0 limit: free fermions at half filling",
+    "reference": -7.656854249492382,
+    "computed": -7.656854249492392,
+    "error": 9.769962616701378e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ssh_chain_10",
+  "family": "lattice-fermion",
+  "collection": "core",
+  "description": "Su-Schrieffer-Heeger chain, 5 cells, v = 0.5, w = 1 (topological)",
+  "references": [
+   "SSH1979"
+  ],
+  "tags": [
+   "free-fermion",
+   "topological"
+  ],
+  "structure": {
+   "n_qubits": 10,
+   "n_terms": 18,
+   "one_norm": 6.5,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.0,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 10,
+   "commuting_groups": 2,
+   "largest_group": 10,
+   "max_group_support": 10,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.10457516339869281,
+   "commutator_weight": 4.0
+  },
+  "spectrum": {
+   "e_min": -4.469490344005444,
+   "e_max": 4.4694903440054325,
+   "spectral_norm": 4.469490344005444,
+   "spectral_norm_traceless": 4.469490344005444,
+   "lambda_over_norm": 1.4543045179005498
+  },
+  "trotter": {
+   "t": 0.483321946706122,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.30952576877470406,
+    0.15362006409030338,
+    0.07666989711317286,
+    0.038317539890895876,
+    0.01915659739999526,
+    0.009578026849172076
+   ],
+   "second_order": [
+    0.03299541778614496,
+    0.00809436666344252,
+    0.0020141579639951107,
+    0.0005029532714118645,
+    0.00012570173174695983,
+    3.142314712820156e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "exact",
+  "check_summary": "free fermions",
+  "verified": true,
+  "max_deviation": 9.769962616701378e-15,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (single-particle SSH matrix)",
+    "reference": -4.469490344005434,
+    "computed": -4.469490344005444,
+    "error": 9.769962616701378e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ising_chain_8",
+  "family": "spin",
+  "collection": "core",
+  "description": "Transverse-field Ising chain, 8 sites, open, J = 1, h = 1",
+  "references": [
+   "Ising1925",
+   "Pfeuty1970"
+  ],
+  "tags": [
+   "local",
+   "stoquastic"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 15,
+   "one_norm": 15.0,
+   "max_weight": 2,
+   "mean_weight": 1.4666666666666666,
+   "diagonal_fraction": 0.4666666666666667,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 15,
+   "commuting_groups": 2,
+   "largest_group": 8,
+   "max_group_support": 8,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.13333333333333333,
+   "commutator_weight": 28.0
+  },
+  "spectrum": {
+   "e_min": -9.837951447459444,
+   "e_max": 9.837951447459416,
+   "spectral_norm": 9.837951447459444,
+   "spectral_norm_traceless": 9.837951447459444,
+   "lambda_over_norm": 1.5247076670492825
+  },
+  "trotter": {
+   "t": 0.20943951023931953,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.40014265812782185,
+    0.19822096882400614,
+    0.09888205391471545,
+    0.04941256220842189,
+    0.024702725789955804,
+    0.012350918567523161
+   ],
+   "second_order": [
+    0.060778819602810105,
+    0.014873413568027745,
+    0.0036987300648292265,
+    0.0009234630554411682,
+    0.00023078965631989103,
+    5.769265905608053e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "exact",
+  "check_summary": "free fermions (Majorana)",
+  "verified": true,
+  "max_deviation": 2.3092638912203256e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Majorana, Pfeuty 1970)",
+    "reference": -9.837951447459421,
+    "computed": -9.837951447459444,
+    "error": 2.3092638912203256e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ising_chain_16_h0.5",
+  "family": "spin",
+  "collection": "core",
+  "description": "Transverse-field Ising chain, 16 sites, open, J = 1, h = 0.5",
+  "references": [
+   "Ising1925",
+   "Pfeuty1970"
+  ],
+  "tags": [
+   "local",
+   "stoquastic"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 31,
+   "one_norm": 23.0,
+   "max_weight": 2,
+   "mean_weight": 1.4838709677419355,
+   "diagonal_fraction": 0.4838709677419355,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 16,
+   "commuting_groups": 2,
+   "largest_group": 16,
+   "max_group_support": 16,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.06451612903225806,
+   "commutator_weight": 30.0
+  },
+  "spectrum": {
+   "e_min": -16.146050955496815,
+   "e_max": 16.14605095549685,
+   "spectral_norm": 16.14605095549685,
+   "spectral_norm_traceless": 16.14605095549685,
+   "lambda_over_norm": 1.424496928901971
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "free fermions (Majorana)",
+  "verified": true,
+  "max_deviation": 4.973799150320701e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Majorana, Pfeuty 1970)",
+    "reference": -16.146050955496804,
+    "computed": -16.146050955496854,
+    "error": 4.973799150320701e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ising_square_3x3",
+  "family": "spin",
+  "collection": "core",
+  "description": "Transverse-field Ising model, 3x3 square lattice, open, J = 1, h = 1",
+  "references": [
+   "Ising1925",
+   "Pfeuty1970"
+  ],
+  "tags": [
+   "local",
+   "2D",
+   "stoquastic"
+  ],
+  "structure": {
+   "n_qubits": 9,
+   "n_terms": 21,
+   "one_norm": 21.0,
+   "max_weight": 2,
+   "mean_weight": 1.5714285714285714,
+   "diagonal_fraction": 0.5714285714285714,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 21,
+   "commuting_groups": 2,
+   "largest_group": 12,
+   "max_group_support": 9,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.11428571428571428,
+   "commutator_weight": 48.0
+  },
+  "spectrum": {
+   "e_min": -13.820790258120464,
+   "e_max": 13.820790258120462,
+   "spectral_norm": 13.820790258120464,
+   "spectral_norm_traceless": 13.820790258120464,
+   "lambda_over_norm": 1.5194500175314765
+  },
+  "trotter": {
+   "t": 0.14959965017094254,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.311238662225665,
+    0.1543220122573853,
+    0.07700357605939898,
+    0.03848226286285129,
+    0.019238693911400456,
+    0.009619042219584775
+   ],
+   "second_order": [
+    0.037046438736165546,
+    0.00905261449242464,
+    0.0022506801967640032,
+    0.0005618989348235384,
+    0.0001404266689708608,
+    3.5103665219653185e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "consistency",
+  "check_summary": "classical / paramagnetic limits",
+  "verified": true,
+  "max_deviation": 1.0658141036401503e-14,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "classical limit h = 0: -J x bonds",
+    "reference": -12.0,
+    "computed": -12.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "paramagnetic limit J = 0: -h n",
+    "reference": -9.0,
+    "computed": -9.00000000000001,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "variational bound E0 <= min(limits)",
+    "reference": null,
+    "computed": -13.820790258120464,
+    "error": null,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "xy_chain_10",
+  "family": "spin",
+  "collection": "core",
+  "description": "XY chain, 10 sites, open, J = 1",
+  "references": [
+   "LiebSchultzMattis1961"
+  ],
+  "tags": [
+   "local",
+   "free-fermion"
+  ],
+  "structure": {
+   "n_qubits": 10,
+   "n_terms": 18,
+   "one_norm": 18.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.0,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 18,
+   "commuting_groups": 2,
+   "largest_group": 10,
+   "max_group_support": 10,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.10457516339869281,
+   "commutator_weight": 32.0
+  },
+  "spectrum": {
+   "e_min": -12.053348366664547,
+   "e_max": 12.05334836666454,
+   "spectral_norm": 12.053348366664547,
+   "spectral_norm_traceless": 12.053348366664547,
+   "lambda_over_norm": 1.493360969287328
+  },
+  "trotter": {
+   "t": 0.17453292519943295,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.3236362209501854,
+    0.1608369032938764,
+    0.08029690387653259,
+    0.04013331065843278,
+    0.020064762139741305,
+    0.010032144208230169
+   ],
+   "second_order": [
+    0.038356537709256885,
+    0.009442331740755962,
+    0.0023515493680694834,
+    0.0005873249308005827,
+    0.00014679611607006736,
+    3.6696834767073014e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "exact",
+  "check_summary": "free fermions",
+  "verified": true,
+  "max_deviation": 5.329070518200751e-15,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "free fermions (Lieb, Schultz, Mattis 1961)",
+    "reference": -12.053348366664542,
+    "computed": -12.053348366664547,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "heisenberg_ring_8",
+  "family": "spin",
+  "collection": "core",
+  "description": "Antiferromagnetic Heisenberg ring, 8 sites, J = 1",
+  "references": [
+   "Heisenberg1928",
+   "Bethe1931"
+  ],
+  "tags": [
+   "local",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 24,
+   "one_norm": 24.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 24,
+   "commuting_groups": 3,
+   "largest_group": 8,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.17391304347826086,
+   "commutator_weight": 96.0
+  },
+  "spectrum": {
+   "e_min": -14.604373635748665,
+   "e_max": 8.000000000000012,
+   "spectral_norm": 14.604373635748665,
+   "spectral_norm_traceless": 14.604373635748665,
+   "lambda_over_norm": 1.6433433297853097
+  },
+  "trotter": {
+   "t": 0.1308996938995747,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.3171871337497458,
+    0.1537188448787722,
+    0.07598613125079763,
+    0.03780881488292987,
+    0.01886225600109703,
+    0.009421063449833286
+   ],
+   "second_order": [
+    0.05765737583956184,
+    0.014063967799749095,
+    0.0034950297731160276,
+    0.0008724610635385615,
+    0.00021803445394608895,
+    5.450356603671996e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "Bethe ansatz",
+  "verified": true,
+  "max_deviation": 5.5067062021407764e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -14.604373635748754,
+    "computed": -14.604373635748699,
+    "error": 5.5067062021407764e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "heisenberg_ring_12",
+  "family": "spin",
+  "collection": "core",
+  "description": "Antiferromagnetic Heisenberg ring, 12 sites, J = 1",
+  "references": [
+   "Heisenberg1928",
+   "Bethe1931"
+  ],
+  "tags": [
+   "local",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 36,
+   "one_norm": 36.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 36,
+   "commuting_groups": 3,
+   "largest_group": 12,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.11428571428571428,
+   "commutator_weight": 144.0
+  },
+  "spectrum": {
+   "e_min": -21.54956366978083,
+   "e_max": 12.000000000000263,
+   "spectral_norm": 21.54956366978083,
+   "spectral_norm_traceless": 21.54956366978083,
+   "lambda_over_norm": 1.6705674672421864
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "Bethe ansatz",
+  "verified": true,
+  "max_deviation": 3.552713678800501e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -21.549563669780866,
+    "computed": -21.54956366978083,
+    "error": 3.552713678800501e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "heisenberg_ring_16",
+  "family": "spin",
+  "collection": "core",
+  "description": "Antiferromagnetic Heisenberg ring, 16 sites, J = 1",
+  "references": [
+   "Heisenberg1928",
+   "Bethe1931"
+  ],
+  "tags": [
+   "local",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 48,
+   "one_norm": 48.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 48,
+   "commuting_groups": 3,
+   "largest_group": 16,
+   "max_group_support": 16,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.0851063829787234,
+   "commutator_weight": 192.0
+  },
+  "spectrum": {
+   "e_min": -28.569185442467187,
+   "e_max": 16.00000000000005,
+   "spectral_norm": 28.569185442467187,
+   "spectral_norm_traceless": 28.569185442467187,
+   "lambda_over_norm": 1.6801319063388318
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "Bethe ansatz",
+  "verified": true,
+  "max_deviation": 1.4210854715202004e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Bethe ansatz (Bethe 1931), Pauli units = 4 x S.S",
+    "reference": -28.569185442467166,
+    "computed": -28.569185442467152,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "heisenberg_square_4x4",
+  "family": "spin",
+  "collection": "core",
+  "description": "Antiferromagnetic Heisenberg model, 4x4 periodic square lattice, J = 1",
+  "references": [
+   "Heisenberg1928",
+   "Schulz1996"
+  ],
+  "tags": [
+   "local",
+   "2D",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 96,
+   "one_norm": 96.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 96,
+   "commuting_groups": 3,
+   "largest_group": 32,
+   "max_group_support": 16,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.12631578947368421,
+   "commutator_weight": 1152.0
+  },
+  "spectrum": {
+   "e_min": -44.91393283371551,
+   "e_max": 32.00000000000007,
+   "spectral_norm": 44.91393283371551,
+   "spectral_norm_traceless": 44.91393283371551,
+   "lambda_over_norm": 2.1374213733502256
+  },
+  "trotter": {},
+  "check_level": "literature",
+  "check_summary": "ED value, Schulz et al.",
+  "verified": true,
+  "max_deviation": 1.2833715558713266e-05,
+  "checks": [
+   {
+    "level": "literature",
+    "method": "Schulz, Ziman, Poilblanc (1996): E0/N = -0.701780 (S.S units, Table 2)",
+    "reference": -44.91392,
+    "computed": -44.913932833715556,
+    "error": 1.2833715558713266e-05,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "xxz_ring_10",
+  "family": "spin",
+  "collection": "core",
+  "description": "XXZ ring, 10 sites, J = 1, anisotropy 0.5",
+  "references": [
+   "Heisenberg1928",
+   "Bethe1931"
+  ],
+  "tags": [
+   "local",
+   "U(1)"
+  ],
+  "structure": {
+   "n_qubits": 10,
+   "n_terms": 30,
+   "one_norm": 25.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 10,
+   "max_group_support": 10,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.13793103448275862,
+   "commutator_weight": 80.0
+  },
+  "spectrum": {
+   "e_min": -15.276131122065724,
+   "e_max": 11.117652985519419,
+   "spectral_norm": 15.276131122065724,
+   "spectral_norm_traceless": 15.276131122065724,
+   "lambda_over_norm": 1.6365400244495518
+  },
+  "trotter": {
+   "t": 0.12566370614359174,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.2551095891831529,
+    0.12504108406719616,
+    0.06201618778529838,
+    0.030894298732468732,
+    0.015420085261594768,
+    0.007703441444409203
+   ],
+   "second_order": [
+    0.03556296168451204,
+    0.008761025027933122,
+    0.0021823983062614176,
+    0.0005451121601148133,
+    0.00013624763370277812,
+    3.4060008921721546e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "Bethe ansatz limit + bounds",
+  "verified": true,
+  "max_deviation": 8.526512829121202e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "delta = 1 limit equals the Bethe ansatz",
+    "reference": -18.061785417968224,
+    "computed": -18.06178541796814,
+    "error": 8.526512829121202e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "E0(XXX) <= E0 <= E0(XY): dE0/d(delta) = <ZZ> < 0 for the antiferromagnet",
+    "reference": null,
+    "computed": -15.276131122065769,
+    "error": null,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "majumdar_ghosh_ring_10",
+  "family": "spin",
+  "collection": "core",
+  "description": "J1-J2 Heisenberg ring at the Majumdar-Ghosh point, 10 sites, J2 = J1/2",
+  "references": [
+   "MajumdarGhosh1969"
+  ],
+  "tags": [
+   "frustrated",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 10,
+   "n_terms": 60,
+   "one_norm": 45.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 30,
+   "commuting_groups": 3,
+   "largest_group": 20,
+   "max_group_support": 10,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.2033898305084746,
+   "commutator_weight": 390.0
+  },
+  "spectrum": {
+   "e_min": -15.000000000000018,
+   "e_max": 15.00000000000006,
+   "spectral_norm": 15.00000000000006,
+   "spectral_norm_traceless": 15.00000000000006,
+   "lambda_over_norm": 2.999999999999988
+  },
+  "trotter": {
+   "t": 0.06981317007977318,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.14384354508347344,
+    0.07198738145527873,
+    0.03597569671970248,
+    0.017978565941640712,
+    0.008986343201200855,
+    0.00449235822391541
+   ],
+   "second_order": [
+    0.012743904547311984,
+    0.003176629512767466,
+    0.0007936062465587935,
+    0.00019836762163763752,
+    4.9589792020841776e-05,
+    1.239731604068835e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "dimer ground state",
+  "verified": true,
+  "max_deviation": 1.7763568394002505e-15,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Majumdar-Ghosh dimer state: E0 = -3N/8 (S.S) = -3N/2 (Pauli)",
+    "reference": -15.0,
+    "computed": -14.999999999999998,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "majumdar_ghosh_ring_12",
+  "family": "spin",
+  "collection": "core",
+  "description": "J1-J2 Heisenberg ring at the Majumdar-Ghosh point, 12 sites, J2 = J1/2",
+  "references": [
+   "MajumdarGhosh1969"
+  ],
+  "tags": [
+   "frustrated",
+   "SU(2)"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 72,
+   "one_norm": 54.0,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 36,
+   "commuting_groups": 3,
+   "largest_group": 24,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.16901408450704225,
+   "commutator_weight": 468.0
+  },
+  "spectrum": {
+   "e_min": -17.999999999999904,
+   "e_max": 18.000000000000117,
+   "spectral_norm": 18.000000000000117,
+   "spectral_norm_traceless": 18.000000000000117,
+   "lambda_over_norm": 2.9999999999999805
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "dimer ground state",
+  "verified": true,
+  "max_deviation": 0.0,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "Majumdar-Ghosh dimer state: E0 = -3N/8 (S.S) = -3N/2 (Pauli)",
+    "reference": -18.0,
+    "computed": -18.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "toric_code_2x2",
+  "family": "spin",
+  "collection": "core",
+  "description": "Toric code on an 2x2 torus (8 edge qubits)",
+  "references": [
+   "Kitaev2003"
+  ],
+  "tags": [
+   "stabilizer",
+   "topological"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 8,
+   "one_norm": 8.0,
+   "max_weight": 4,
+   "mean_weight": 4.0,
+   "diagonal_fraction": 0.5,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 8,
+   "commuting_groups": 1,
+   "largest_group": 8,
+   "max_group_support": 8,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.0,
+   "commutator_weight": 0.0
+  },
+  "spectrum": {
+   "e_min": -8.00000000000001,
+   "e_max": 8.000000000000002,
+   "spectral_norm": 8.00000000000001,
+   "spectral_norm_traceless": 8.00000000000001,
+   "lambda_over_norm": 0.9999999999999987
+  },
+  "trotter": {
+   "t": 0.39269908169872414,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    1.2040299804890568e-14,
+    1.2358437053494827e-14,
+    1.3444564309277928e-14,
+    2.454914136481843e-14,
+    4.829910953628058e-14,
+    9.773912229803941e-14
+   ],
+   "second_order": [
+    1.2040299804890568e-14,
+    1.2358437053494827e-14,
+    1.3444564309277928e-14,
+    2.454914136481843e-14,
+    4.829910953628058e-14,
+    9.773912229803941e-14
+   ],
+   "groups": 1
+  },
+  "check_level": "exact",
+  "check_summary": "stabilizer ground energy",
+  "verified": true,
+  "max_deviation": 1.0658141036401503e-14,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "all stabilizers commute",
+    "reference": null,
+    "computed": null,
+    "error": null,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "E0 = -(stars + plaquettes) (Kitaev 2003)",
+    "reference": -8.0,
+    "computed": -8.00000000000001,
+    "error": 1.0658141036401503e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "toric_code_3x3",
+  "family": "spin",
+  "collection": "core",
+  "description": "Toric code on an 3x3 torus (18 edge qubits)",
+  "references": [
+   "Kitaev2003"
+  ],
+  "tags": [
+   "stabilizer",
+   "topological"
+  ],
+  "structure": {
+   "n_qubits": 18,
+   "n_terms": 18,
+   "one_norm": 18.0,
+   "max_weight": 4,
+   "mean_weight": 4.0,
+   "diagonal_fraction": 0.5,
+   "distinct_coefficients": 1,
+   "largest_equal_class": 18,
+   "commuting_groups": 1,
+   "largest_group": 18,
+   "max_group_support": 18,
+   "qwc_groups": 2,
+   "anticommuting_density": 0.0,
+   "commutator_weight": 0.0
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "stabilizer ground energy",
+  "verified": true,
+  "max_deviation": 0.0,
+  "checks": [
+   {
+    "level": "exact",
+    "method": "all stabilizers commute",
+    "reference": null,
+    "computed": null,
+    "error": null,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "E0 = -(stars + plaquettes) (Kitaev 2003)",
+    "reference": -18.0,
+    "computed": -18.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "schwinger_8",
+  "family": "gauge",
+  "collection": "core",
+  "description": "Lattice Schwinger model, 8 staggered sites, w = 1, m = 0.5, J = 1",
+  "references": [
+   "Schwinger1962",
+   "KogutSusskind1975",
+   "Martinez2016"
+  ],
+  "tags": [
+   "long-range",
+   "gauge"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 43,
+   "one_norm": 43.5,
+   "max_weight": 2,
+   "mean_weight": 1.813953488372093,
+   "diagonal_fraction": 0.6744186046511628,
+   "distinct_coefficients": 11,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 29,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.19047619047619047,
+   "commutator_weight": 196.0
+  },
+  "spectrum": {
+   "e_min": -4.425261605881817,
+   "e_max": 44.62435493633913,
+   "spectral_norm": 44.62435493633913,
+   "spectral_norm_traceless": 36.62435493633913,
+   "lambda_over_norm": 1.1877342297389863
+  },
+  "trotter": {
+   "t": 0.07222052077217915,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.03422910369890276,
+    0.017080489535616014,
+    0.008534982809671353,
+    0.004266573346749491,
+    0.002133106514623658,
+    0.0010665143746491149
+   ],
+   "second_order": [
+    0.0012912493588735237,
+    0.0003215401588366489,
+    8.030607492859775e-05,
+    2.0071591881643677e-05,
+    5.017590174083189e-06,
+    1.2543783083824683e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "Gauss-law diagonal; $J=0$ limit",
+  "verified": true,
+  "max_deviation": 0.0,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "diagonal equals mass + electric energy from Gauss's law, state by state",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "J = 0 limit: free staggered fermions",
+    "reference": -5.28318766624563,
+    "computed": -5.28318766624563,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "schwinger_12",
+  "family": "gauge",
+  "collection": "core",
+  "description": "Lattice Schwinger model, 12 staggered sites, w = 1, m = 0.5, J = 1",
+  "references": [
+   "Schwinger1962",
+   "KogutSusskind1975",
+   "Martinez2016"
+  ],
+  "tags": [
+   "long-range",
+   "gauge"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 89,
+   "one_norm": 139.5,
+   "max_weight": 2,
+   "mean_weight": 1.8651685393258426,
+   "diagonal_fraction": 0.7528089887640449,
+   "distinct_coefficients": 17,
+   "largest_equal_class": 32,
+   "commuting_groups": 3,
+   "largest_group": 67,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.11338100102145046,
+   "commutator_weight": 792.0
+  },
+  "spectrum": {
+   "e_min": -6.776282506955215,
+   "e_max": 146.5831032240196,
+   "spectral_norm": 146.5831032240196,
+   "spectral_norm_traceless": 128.5831032240196,
+   "lambda_over_norm": 1.0849014878491523
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "Gauss-law diagonal; $J=0$ limit",
+  "verified": true,
+  "max_deviation": 1.5987211554602254e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "diagonal equals mass + electric energy from Gauss's law, state by state",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "J = 0 limit: free staggered fermions",
+    "reference": -8.087789889960261,
+    "computed": -8.087789889960245,
+    "error": 1.5987211554602254e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "syk_8",
+  "family": "random",
+  "collection": "core",
+  "description": "SYK model, 8 Majoranas (4 qubits), J = 1, seed 0",
+  "references": [
+   "SachdevYe1993",
+   "MaldacenaStanford2016"
+  ],
+  "tags": [
+   "all-to-all",
+   "random"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 70,
+   "one_norm": 5.85532823308168,
+   "max_weight": 4,
+   "mean_weight": 3.142857142857143,
+   "diagonal_fraction": 0.08571428571428572,
+   "distinct_coefficients": 70,
+   "largest_equal_class": 1,
+   "commuting_groups": 6,
+   "largest_group": 14,
+   "max_group_support": 4,
+   "qwc_groups": 41,
+   "anticommuting_density": 0.463768115942029,
+   "commutator_weight": 15.762535578823432
+  },
+  "spectrum": {
+   "e_min": -1.5785123369562981,
+   "e_max": 1.4690774590671327,
+   "spectral_norm": 1.5785123369562981,
+   "spectral_norm_traceless": 1.5785123369562981,
+   "lambda_over_norm": 3.709396560290417
+  },
+  "trotter": {
+   "t": 0.5365357036417344,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.15574522711450103,
+    0.07701144791898114,
+    0.0382663724649728,
+    0.019070345761283424,
+    0.009519118149617945,
+    0.004755505261461631
+   ],
+   "second_order": [
+    0.02890129236267478,
+    0.007021953748472773,
+    0.0017430833237009917,
+    0.0004350003081047629,
+    0.0001087019943441276,
+    2.7172494590602557e-05
+   ],
+   "groups": 6
+  },
+  "check_level": "independent",
+  "check_summary": "dense Majorana matrices",
+  "verified": true,
+  "max_deviation": 2.4424906541753444e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 2.4424906541753444e-15,
+    "error": 2.4424906541753444e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "syk_12",
+  "family": "random",
+  "collection": "core",
+  "description": "SYK model, 12 Majoranas (6 qubits), J = 1, seed 0",
+  "references": [
+   "SachdevYe1993",
+   "MaldacenaStanford2016"
+  ],
+  "tags": [
+   "all-to-all",
+   "random"
+  ],
+  "structure": {
+   "n_qubits": 6,
+   "n_terms": 495,
+   "one_norm": 23.57022702553834,
+   "max_weight": 6,
+   "mean_weight": 4.165656565656565,
+   "diagonal_fraction": 0.030303030303030304,
+   "distinct_coefficients": 495,
+   "largest_equal_class": 1,
+   "commuting_groups": 58,
+   "largest_group": 15,
+   "max_group_support": 6,
+   "qwc_groups": 186,
+   "anticommuting_density": 0.5182186234817814,
+   "commutator_weight": 287.9947073508165
+  },
+  "spectrum": {
+   "e_min": -2.2924512085947093,
+   "e_max": 2.330909436469532,
+   "spectral_norm": 2.330909436469532,
+   "spectral_norm_traceless": 2.330909436469532,
+   "lambda_over_norm": 10.112030376108708
+  },
+  "trotter": {
+   "t": 0.13328648256912748,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.02952269084871046,
+    0.01471251076431797,
+    0.007342052168815943,
+    0.0036672667219784707,
+    0.0018326704056968724,
+    0.000916091772099699
+   ],
+   "second_order": [
+    0.001511374613583998,
+    0.0003771523585764623,
+    9.424500821444959e-05,
+    2.355856140579904e-05,
+    5.889472218348253e-06,
+    1.4723575590703782e-06
+   ],
+   "groups": 58
+  },
+  "check_level": "independent",
+  "check_summary": "dense Majorana matrices",
+  "verified": true,
+  "max_deviation": 6.217248937900877e-15,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 6.217248937900877e-15,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "syk_16",
+  "family": "random",
+  "collection": "core",
+  "description": "SYK model, 16 Majoranas (8 qubits), J = 1, seed 0",
+  "references": [
+   "SachdevYe1993",
+   "MaldacenaStanford2016"
+  ],
+  "tags": [
+   "all-to-all",
+   "random"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 1820,
+   "one_norm": 55.531621632110905,
+   "max_weight": 8,
+   "mean_weight": 5.076923076923077,
+   "diagonal_fraction": 0.015384615384615385,
+   "distinct_coefficients": 1820,
+   "largest_equal_class": 1,
+   "commuting_groups": 129,
+   "largest_group": 28,
+   "max_group_support": 8,
+   "qwc_groups": 571,
+   "anticommuting_density": 0.5101704233095107,
+   "commutator_weight": 1572.3438427158576
+  },
+  "spectrum": {
+   "e_min": -3.0578767097582946,
+   "e_max": 3.107491672472843,
+   "spectral_norm": 3.107491672472843,
+   "spectral_norm_traceless": 3.107491672472843,
+   "lambda_over_norm": 17.87023988640993
+  },
+  "trotter": {
+   "t": 0.05657304003118075,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.009650493624069292,
+    0.0048246433893891945,
+    0.002412107355601089,
+    0.001205992302275338,
+    0.0006029798425937179,
+    0.00030148572415666794
+   ],
+   "second_order": [
+    0.000310230227881438,
+    7.75225693170476e-05,
+    1.937845459501071e-05,
+    4.8444769006051885e-06,
+    1.2111106709535474e-06,
+    3.0277714205556343e-07
+   ],
+   "groups": 129
+  },
+  "check_level": "independent",
+  "check_summary": "dense Majorana matrices",
+  "verified": true,
+  "max_deviation": 3.597122599785507e-14,
+  "checks": [
+   {
+    "level": "independent",
+    "method": "spectrum equals dense Majorana-matrix construction (max deviation)",
+    "reference": 0.0,
+    "computed": 3.597122599785507e-14,
+    "error": 3.597122599785507e-14,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "random_pauli_12",
+  "family": "random",
+  "collection": "core",
+  "description": "Random Pauli sum: 12 qubits, 120 terms of weight 1-4, seed 0",
+  "references": [],
+  "tags": [
+   "random"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 106,
+   "one_norm": 91.5879433031672,
+   "max_weight": 4,
+   "mean_weight": 2.5283018867924527,
+   "diagonal_fraction": 0.11320754716981132,
+   "distinct_coefficients": 106,
+   "largest_equal_class": 1,
+   "commuting_groups": 16,
+   "largest_group": 18,
+   "max_group_support": 12,
+   "qwc_groups": 15,
+   "anticommuting_density": 0.27942497753818507,
+   "commutator_weight": 2249.4421015471107
+  },
+  "spectrum": {
+   "e_min": -30.590370191308715,
+   "e_max": 29.59150341755527,
+   "spectral_norm": 30.590370191308715,
+   "spectral_norm_traceless": 30.590370191308715,
+   "lambda_over_norm": 2.994012257138
+  },
+  "trotter": {},
+  "check_level": "consistency",
+  "check_summary": "Hermiticity",
+  "verified": true,
+  "max_deviation": 0.0,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "Hermitian matrix",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain2_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: ethylene (polyene chain), site basis; 2 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 14,
+   "one_norm": 29.95696709189427,
+   "max_weight": 2,
+   "mean_weight": 1.7142857142857142,
+   "diagonal_fraction": 0.7142857142857143,
+   "distinct_coefficients": 4,
+   "largest_equal_class": 4,
+   "commuting_groups": 2,
+   "largest_group": 10,
+   "max_group_support": 4,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.26373626373626374,
+   "commutator_weight": 165.16348420055837
+  },
+  "spectrum": {
+   "e_min": -26.367923500985903,
+   "e_max": 7.700227091894277,
+   "spectral_norm": 26.367923500985903,
+   "spectral_norm_traceless": 24.455227091894272,
+   "lambda_over_norm": 1.22497194482498
+  },
+  "trotter": {
+   "t": 0.10487018408615345,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.09962236258423787,
+    0.049033481534675856,
+    0.02442161390282425,
+    0.012198980473047629,
+    0.006098013932168666,
+    0.00304882249066413
+   ],
+   "second_order": [
+    0.019485212617617337,
+    0.0047829885793063695,
+    0.0011903278886878348,
+    0.000297244830357389,
+    7.429016059579866e-05,
+    1.8571225094436314e-05
+   ],
+   "groups": 2
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 1.4097167877480388e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 5.730527163905208e-12,
+    "error": 5.730527163905208e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.197442310920451e-14,
+    "error": 3.197442310920451e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -26.367923501,
+    "computed": -26.367923500985903,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 1.4097167877480388e-11,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain2_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: ethylene (polyene chain), site basis, BLISS shift of least one-norm; 2 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 4,
+   "n_terms": 6,
+   "one_norm": 7.216626454052863,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.3333333333333333,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 4,
+   "commuting_groups": 2,
+   "largest_group": 4,
+   "max_group_support": 4,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.5333333333333333,
+   "commutator_weight": 18.869718799441593
+  },
+  "spectrum": {
+   "e_min": -26.367923500985903,
+   "e_max": -14.842303590908362,
+   "spectral_norm": 26.367923500985903,
+   "spectral_norm_traceless": 5.762809955038772,
+   "lambda_over_norm": 1.2522756277504745
+  },
+  "trotter": {
+   "t": 0.4353270428491518,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.862306866786295,
+    0.24992125356001038,
+    0.10984534112630709,
+    0.05323882292231935,
+    0.026414780118093555,
+    0.013181989556185205
+   ],
+   "second_order": [
+    0.7345747048225828,
+    0.11526334017288278,
+    0.02578726170651576,
+    0.006277662519989982,
+    0.0015591350626993144,
+    0.00038914569210412344
+   ],
+   "groups": 2
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.7133852376646246e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.7133852376646246e-11,
+    "error": 4.7133852376646246e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 8.881784197001252e-16,
+    "error": 8.881784197001252e-16,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -26.367923501,
+    "computed": -26.367923500985903,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 1.4097167877480388e-11,
+    "error": 1.4097167877480388e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain4_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: butadiene (polyene chain), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 48,
+   "one_norm": 86.24886711161878,
+   "max_weight": 2,
+   "mean_weight": 1.8333333333333333,
+   "diagonal_fraction": 0.75,
+   "distinct_coefficients": 8,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.15602836879432624,
+   "commutator_weight": 860.0974592629019
+  },
+  "spectrum": {
+   "e_min": -53.71566849293832,
+   "e_max": 36.93984711161872,
+   "spectral_norm": 53.71566849293832,
+   "spectral_norm_traceless": 70.44984711161877,
+   "lambda_over_norm": 1.2242591098170659
+  },
+  "trotter": {
+   "t": 0.0364247410870233,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.029530457788242006,
+    0.01466674564030637,
+    0.007311924123484538,
+    0.0036509878786040173,
+    0.0018242984487421645,
+    0.0009118563335925124
+   ],
+   "second_order": [
+    0.0019477141781371562,
+    0.0004857131981720765,
+    0.00012135270906218543,
+    3.033345858030407e-05,
+    7.583069816410869e-06,
+    1.8957490288273188e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.334310688136611e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.8772539078781847e-11,
+    "error": 1.8772539078781847e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.6290081223123707e-13,
+    "error": 2.6290081223123707e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -53.4859748045,
+    "computed": -53.48597480450904,
+    "error": 9.038103598868474e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.334310688136611e-11,
+    "error": 4.334310688136611e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain4_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: butadiene (polyene chain), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 36,
+   "one_norm": 28.170904541960574,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.6666666666666666,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 24,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.20317460317460317,
+   "commutator_weight": 200.74244875370243
+  },
+  "spectrum": {
+   "e_min": -53.485974804509105,
+   "e_max": -26.78588569514333,
+   "spectral_norm": 53.485974804509105,
+   "spectral_norm_traceless": 14.104937590858963,
+   "lambda_over_norm": 1.9972370923652574
+  },
+  "trotter": {
+   "t": 0.11151905502041617,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.2712141899958967,
+    0.13155184494519015,
+    0.06502165769942683,
+    0.03235169987263903,
+    0.016139624676196493,
+    0.008061194662026407
+   ],
+   "second_order": [
+    0.05320582059776215,
+    0.012989860184690819,
+    0.0032288078820161266,
+    0.0008060479806580842,
+    0.0002014400569271817,
+    5.035552098979657e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.334310688136611e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.942446369364916e-11,
+    "error": 3.942446369364916e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 2.6645352591003757e-15,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -53.4859748045,
+    "computed": -53.48597480450904,
+    "error": 9.038103598868474e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.334310688136611e-11,
+    "error": 4.334310688136611e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain6_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: hexatriene (polyene chain), site basis; 6 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 98,
+   "one_norm": 154.1827589919226,
+   "max_weight": 2,
+   "mean_weight": 1.8775510204081634,
+   "diagonal_fraction": 0.7959183673469388,
+   "distinct_coefficients": 11,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.09593940669051125,
+   "commutator_weight": 1830.8083565463612
+  },
+  "spectrum": {
+   "e_min": -81.64459266686087,
+   "e_max": 77.82145899192264,
+   "spectral_norm": 81.64459266686087,
+   "spectral_norm_traceless": 128.0864589919226,
+   "lambda_over_norm": 1.2037397255368398
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 7.739231477899011e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.739231477899011e-11,
+    "error": 7.739231477899011e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.7053025658242404e-13,
+    "error": 1.7053025658242404e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -80.6456233824,
+    "computed": -80.64562338237782,
+    "error": 2.2183144210430328e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 3.373656909388956e-11,
+    "error": 3.373656909388956e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain6_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: hexatriene (polyene chain), site basis, BLISS shift of least one-norm; 6 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 70,
+   "one_norm": 58.97470707591702,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.7142857142857143,
+   "distinct_coefficients": 9,
+   "largest_equal_class": 12,
+   "commuting_groups": 3,
+   "largest_group": 50,
+   "max_group_support": 12,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.125879917184265,
+   "commutator_weight": 551.2272567022188
+  },
+  "spectrum": {
+   "e_min": -80.64562338237778,
+   "e_max": -28.720680370466194,
+   "spectral_norm": 80.64562338237778,
+   "spectral_norm_traceless": 29.378695503447315,
+   "lambda_over_norm": 2.0073970632561573
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 3.3729463666531956e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.70174985214544e-11,
+    "error": 1.70174985214544e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.993605777301127e-15,
+    "error": 7.993605777301127e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -80.6456233824,
+    "computed": -80.64562338237782,
+    "error": 2.2183144210430328e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 3.3729463666531956e-11,
+    "error": 3.3729463666531956e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain8_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: octatetraene (polyene chain), site basis; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 164,
+   "one_norm": 229.95374631726733,
+   "max_weight": 2,
+   "mean_weight": 1.9024390243902438,
+   "diagonal_fraction": 0.8292682926829268,
+   "distinct_coefficients": 14,
+   "largest_equal_class": 24,
+   "commuting_groups": 3,
+   "largest_group": 136,
+   "max_group_support": 16,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.06464162801137213,
+   "commutator_weight": 2977.9011446582917
+  },
+  "spectrum": {
+   "e_min": -109.28248120085885,
+   "e_max": 126.54016631726746,
+   "spectral_norm": 126.54016631726746,
+   "spectral_norm_traceless": 193.56016631726737,
+   "lambda_over_norm": 1.1880220537749833
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.991136393073248e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.673345989023801e-10,
+    "error": 2.673345989023801e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 9.237055564881302e-13,
+    "error": 9.237055564881302e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 4.263256414560601e-14,
+    "error": 4.263256414560601e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.814469593,
+    "computed": -107.81446959349422,
+    "error": 4.942251052852953e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.991136393073248e-10,
+    "error": 4.991136393073248e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain8_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: octatetraene (polyene chain), site basis, BLISS shift of least one-norm; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 148,
+   "one_norm": 100.67517712520879,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.8108108108108109,
+   "distinct_coefficients": 12,
+   "largest_equal_class": 36,
+   "commuting_groups": 3,
+   "largest_group": 120,
+   "max_group_support": 16,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.0742783599926457,
+   "commutator_weight": 1125.5131351493947
+  },
+  "spectrum": {
+   "e_min": -107.81446959349852,
+   "e_max": -22.66600362268015,
+   "spectral_norm": 107.81446959349852,
+   "spectral_norm_traceless": 53.28964876987202,
+   "lambda_over_norm": 1.889206993274964
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.991420610167552e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.0878587747574784e-10,
+    "error": 2.0878587747574784e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 6.217248937900877e-15,
+    "error": 6.217248937900877e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.814469593,
+    "computed": -107.81446959349422,
+    "error": 4.942251052852953e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.991420610167552e-10,
+    "error": 4.991420610167552e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain10_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: decapentaene (polyene chain), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 246,
+   "one_norm": 311.61964212699195,
+   "max_weight": 2,
+   "mean_weight": 1.91869918699187,
+   "diagonal_fraction": 0.8536585365853658,
+   "distinct_coefficients": 17,
+   "largest_equal_class": 32,
+   "commuting_groups": 3,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.04645760743321719,
+   "commutator_weight": 4254.480285682977
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 3.944649051845772e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 8.071765478234738e-12,
+    "error": 8.071765478234738e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.9274360713316128e-12,
+    "error": 2.9274360713316128e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -134.986139232,
+    "computed": -134.98613923239446,
+    "error": 3.944649051845772e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain10_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: decapentaene (polyene chain), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A1",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 214,
+   "one_norm": 144.48113830647554,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.8317757009345794,
+   "distinct_coefficients": 15,
+   "largest_equal_class": 32,
+   "commuting_groups": 3,
+   "largest_group": 178,
+   "max_group_support": 20,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.054056425782106975,
+   "commutator_weight": 1746.0093619465135
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.755520421895199e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.755520421895199e-10,
+    "error": 4.755520421895199e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -134.986139232,
+    "computed": -134.98613923239446,
+    "error": 3.944649051845772e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring4_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: square cyclobutadiene (annulene ring), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 52,
+   "one_norm": 96.62046962563848,
+   "max_weight": 4,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.6923076923076923,
+   "distinct_coefficients": 5,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.18099547511312217,
+   "commutator_weight": 1238.088398701679
+  },
+  "spectrum": {
+   "e_min": -53.585971680833765,
+   "e_max": 42.38750962563837,
+   "spectral_norm": 53.585971680833765,
+   "spectral_norm_traceless": 75.89750962563849,
+   "lambda_over_norm": 1.2730387347650163
+  },
+  "trotter": {
+   "t": 0.03251477317137945,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.024496977272609174,
+    0.012227539510672118,
+    0.006111191374191711,
+    0.003055275416706076,
+    0.0015275977754474186,
+    0.0007637938988657655
+   ],
+   "second_order": [
+    0.0017034666642318432,
+    0.0004246921989537628,
+    0.00010609996910275712,
+    2.652042976581812e-05,
+    6.629822362997834e-06,
+    1.6574377743484783e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 3.8482994568767026e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.8482994568767026e-11,
+    "error": 3.8482994568767026e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.126388037344441e-13,
+    "error": 3.126388037344441e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -52.6281515958,
+    "computed": -52.628151595774916,
+    "error": 2.5082158572331537e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.878408622564166e-11,
+    "error": 2.878408622564166e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring4_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: square cyclobutadiene (annulene ring), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 28,
+   "one_norm": 27.2310178572989,
+   "max_weight": 4,
+   "mean_weight": 2.2857142857142856,
+   "diagonal_fraction": 0.42857142857142855,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 12,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.2962962962962963,
+   "commutator_weight": 188.54635654969087
+  },
+  "spectrum": {
+   "e_min": -52.62815159577506,
+   "e_max": -29.330655659728766,
+   "spectral_norm": 52.62815159577506,
+   "spectral_norm_traceless": 11.732457836858824,
+   "lambda_over_norm": 2.3209985696048805
+  },
+  "trotter": {
+   "t": 0.11536816838992055,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.2924055835133201,
+    0.14320937649227156,
+    0.07126436422668024,
+    0.03559052411453952,
+    0.017789998760801118,
+    0.008894315139021324
+   ],
+   "second_order": [
+    0.07163363786452907,
+    0.017279659321307407,
+    0.004282775586260241,
+    0.0010684043126186493,
+    0.00026695846553437963,
+    6.673071066472754e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.8766322657247656e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.241318159372895e-11,
+    "error": 1.241318159372895e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -52.6281515958,
+    "computed": -52.628151595774916,
+    "error": 2.5082158572331537e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.8766322657247656e-11,
+    "error": 2.8766322657247656e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring6_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: benzene (annulene ring), site basis; 6 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 102,
+   "one_norm": 172.10231180852608,
+   "max_weight": 6,
+   "mean_weight": 2.0392156862745097,
+   "diagonal_fraction": 0.7647058823529411,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 24,
+   "commuting_groups": 3,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.10716365754222482,
+   "commutator_weight": 2420.208730718149
+  },
+  "spectrum": {
+   "e_min": -82.55392373277965,
+   "e_max": 90.75287180852601,
+   "spectral_norm": 90.75287180852601,
+   "spectral_norm_traceless": 141.01787180852594,
+   "lambda_over_norm": 1.2204290817989836
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.739320047519868e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.739320047519868e-10,
+    "error": 4.739320047519868e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 4.689582056016661e-13,
+    "error": 4.689582056016661e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.289546495783725e-11,
+    "error": 4.289546495783725e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring6_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: benzene (annulene ring), site basis, BLISS shift of least one-norm; 6 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 66,
+   "one_norm": 55.52166059217127,
+   "max_weight": 6,
+   "mean_weight": 2.242424242424242,
+   "diagonal_fraction": 0.6363636363636364,
+   "distinct_coefficients": 4,
+   "largest_equal_class": 24,
+   "commuting_groups": 3,
+   "largest_group": 42,
+   "max_group_support": 12,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.14545454545454545,
+   "commutator_weight": 514.9828760207251
+  },
+  "spectrum": {
+   "e_min": -82.55392373277918,
+   "e_max": -37.10989349124587,
+   "spectral_norm": 82.55392373277918,
+   "spectral_norm_traceless": 24.431193291131585,
+   "lambda_over_norm": 2.272572605461944
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.759925786856911e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.759925786856911e-11,
+    "error": 4.759925786856911e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 5.329070518200751e-15,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.290257038519485e-11,
+    "error": 4.290257038519485e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring6_huckel",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: benzene (annulene ring), Hueckel-orbital basis; 6 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "huckel",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 12,
+   "n_terms": 406,
+   "one_norm": 199.71221240174498,
+   "max_weight": 12,
+   "mean_weight": 5.103448275862069,
+   "diagonal_fraction": 0.1921182266009852,
+   "distinct_coefficients": 27,
+   "largest_equal_class": 64,
+   "commuting_groups": 20,
+   "largest_group": 78,
+   "max_group_support": 12,
+   "qwc_groups": 117,
+   "anticommuting_density": 0.3900018244845831,
+   "commutator_weight": 8429.440035005508
+  },
+  "spectrum": {
+   "e_min": -82.55392373278005,
+   "e_max": 90.75287180852604,
+   "spectral_norm": 90.75287180852604,
+   "spectral_norm_traceless": 141.01787180852608,
+   "lambda_over_norm": 1.4162191631491505
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "block spectra; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.5502799871901516e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.5502799871901516e-10,
+    "error": 2.5502799871901516e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 2.581268532253489e-15,
+    "error": 2.581268532253489e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "spectrum equals the site file in every (N_up, N_down) block of the full register",
+    "reference": 0.0,
+    "computed": 5.115907697472721e-13,
+    "error": 5.115907697472721e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -82.5539237328,
+    "computed": -82.55392373277968,
+    "error": 2.0321522242738865e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.2945202949340455e-11,
+    "error": 4.2945202949340455e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring8_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar cyclooctatetraene ([8]annulene) (annulene ring), site basis; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 168,
+   "one_norm": 255.37983218751043,
+   "max_weight": 8,
+   "mean_weight": 2.0476190476190474,
+   "diagonal_fraction": 0.8095238095238095,
+   "distinct_coefficients": 7,
+   "largest_equal_class": 32,
+   "commuting_groups": 3,
+   "largest_group": 136,
+   "max_group_support": 16,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.07071571143427431,
+   "commutator_weight": 3763.8785901652077
+  },
+  "spectrum": {
+   "e_min": -109.94027569961219,
+   "e_max": 146.91391218751068,
+   "spectral_norm": 146.91391218751068,
+   "spectral_norm_traceless": 213.93391218751114,
+   "lambda_over_norm": 1.1937323520904546
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.89563944938709e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.89563944938709e-10,
+    "error": 4.89563944938709e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.808509063674137e-12,
+    "error": 3.808509063674137e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.925035242,
+    "computed": -107.92503524222657,
+    "error": 2.2656365672446555e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.2819790501671378e-10,
+    "error": 2.2819790501671378e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring8_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar cyclooctatetraene ([8]annulene) (annulene ring), site basis, BLISS shift of least one-norm; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 120,
+   "one_norm": 87.41976477083631,
+   "max_weight": 8,
+   "mean_weight": 2.2,
+   "diagonal_fraction": 0.7333333333333333,
+   "distinct_coefficients": 5,
+   "largest_equal_class": 32,
+   "commuting_groups": 3,
+   "largest_group": 88,
+   "max_group_support": 16,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.09411764705882353,
+   "commutator_weight": 953.3379323908985
+  },
+  "spectrum": {
+   "e_min": -107.92503524222833,
+   "e_max": -42.78120497143498,
+   "spectral_norm": 107.92503524222833,
+   "spectral_norm_traceless": 34.19438323115494,
+   "lambda_over_norm": 2.5565533432750165
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.2822632672614418e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.630873379734112e-11,
+    "error": 3.630873379734112e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 5.329070518200751e-15,
+    "error": 5.329070518200751e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.925035242,
+    "computed": -107.92503524222657,
+    "error": 2.2656365672446555e-10,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.2822632672614418e-10,
+    "error": 2.2822632672614418e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring10_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar [10]annulene (annulene ring), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 250,
+   "one_norm": 344.0652835722658,
+   "max_weight": 10,
+   "mean_weight": 2.048,
+   "diagonal_fraction": 0.84,
+   "distinct_coefficients": 8,
+   "largest_equal_class": 40,
+   "commuting_groups": 4,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.05012048192771084,
+   "commutator_weight": 5219.616787527616
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.657998265931383e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.657998265931383e-10,
+    "error": 2.657998265931383e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 5.968558980384842e-13,
+    "error": 5.968558980384842e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -136.175304172,
+    "computed": -136.17530417203864,
+    "error": 3.8625103115919046e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring10_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar [10]annulene (annulene ring), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "A2",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 190,
+   "one_norm": 128.73250895678245,
+   "max_weight": 10,
+   "mean_weight": 2.168421052631579,
+   "diagonal_fraction": 0.7894736842105263,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 40,
+   "commuting_groups": 4,
+   "largest_group": 150,
+   "max_group_support": 20,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.06460595934280144,
+   "commutator_weight": 1528.9073256252673
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.1753976398031227e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.1753976398031227e-10,
+    "error": 2.1753976398031227e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -136.175304172,
+    "computed": -136.17530417203864,
+    "error": 3.8625103115919046e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain4_hubbard_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: butadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 24,
+   "one_norm": 49.30901999999999,
+   "max_weight": 2,
+   "mean_weight": 1.6666666666666667,
+   "diagonal_fraction": 0.5,
+   "distinct_coefficients": 4,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 12,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.2028985507246377,
+   "commutator_weight": 379.01794063959994
+  },
+  "spectrum": {
+   "e_min": -51.56445724143718,
+   "e_max": -7.105427357601002e-15,
+   "spectral_norm": 51.56445724143718,
+   "spectral_norm_traceless": 33.50999999999999,
+   "lambda_over_norm": 1.471471799462847
+  },
+  "trotter": {
+   "t": 0.06371233201531472,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.24820483976184082,
+    0.12292404922158516,
+    0.06131382585329552,
+    0.030638364501679137,
+    0.015316862996033033,
+    0.007658141569515175
+   ],
+   "second_order": [
+    0.03595338644883109,
+    0.008850209354316164,
+    0.002203929950040294,
+    0.000550443874847924,
+    0.00013757731031615328,
+    3.439222401284416e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 5.8975047068088315e-12,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.7516698922,
+    "computed": -49.751669892205896,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 5.8975047068088315e-12,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain4_hubbard_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: butadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 16,
+   "one_norm": 26.92902,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.25,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 8,
+   "max_group_support": 8,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.26666666666666666,
+   "commutator_weight": 202.22690683960002
+  },
+  "spectrum": {
+   "e_min": -49.75166989220586,
+   "e_max": -17.26833010779411,
+   "spectral_norm": 49.75166989220586,
+   "spectral_norm_traceless": 16.241669892205888,
+   "lambda_over_norm": 1.6580203993016012
+  },
+  "trotter": {
+   "t": 0.11666197483569,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.7587227111768775,
+    0.37026109773339844,
+    0.1838932858455379,
+    0.0917895643948192,
+    0.045875076888376824,
+    0.022935073117238754
+   ],
+   "second_order": [
+    0.20582060033363328,
+    0.04889231812093045,
+    0.012061053254581162,
+    0.00300513769336425,
+    0.0007506516879297633,
+    0.00018762337821001668
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 5.8975047068088315e-12,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.7516698922,
+    "computed": -49.751669892205896,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 5.8975047068088315e-12,
+    "error": 5.8975047068088315e-12,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring4_hubbard_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: square cyclobutadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 28,
+   "one_norm": 54.232960000000006,
+   "max_weight": 4,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.42857142857142855,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 12,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.21164021164021163,
+   "commutator_weight": 516.2166010952001
+  },
+  "spectrum": {
+   "e_min": -53.496417506813295,
+   "e_max": -7.105427357601002e-15,
+   "spectral_norm": 53.496417506813295,
+   "spectral_norm_traceless": 33.50999999999999,
+   "lambda_over_norm": 1.6184112205311854
+  },
+  "trotter": {
+   "t": 0.05792773718398909,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.18786506745821943,
+    0.09293961392363424,
+    0.04634685423582038,
+    0.023158110167159043,
+    0.011577136967467762,
+    0.005788326817365968
+   ],
+   "second_order": [
+    0.029767702863473456,
+    0.007325782863784263,
+    0.0018241777072308617,
+    0.0004555901511607345,
+    0.00011386914562085942,
+    2.8465511919570762e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.3925751924689393e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.8730645491,
+    "computed": -49.873064549056075,
+    "error": 4.3925751924689393e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.391154106997419e-11,
+    "error": 4.391154106997419e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring4_hubbard_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: square cyclobutadiene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 20,
+   "one_norm": 31.852960000000003,
+   "max_weight": 4,
+   "mean_weight": 2.4,
+   "diagonal_fraction": 0.2,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 16,
+   "commuting_groups": 3,
+   "largest_group": 8,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.25263157894736843,
+   "commutator_weight": 284.32667869520003
+  },
+  "spectrum": {
+   "e_min": -49.8730645490561,
+   "e_max": -17.146935450943968,
+   "spectral_norm": 49.8730645490561,
+   "spectral_norm_traceless": 16.363064549056105,
+   "lambda_over_norm": 1.946637801525841
+  },
+  "trotter": {
+   "t": 0.09862796592812074,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.5132779542987834,
+    0.24943080679575125,
+    0.12381051466424424,
+    0.06179142974934388,
+    0.030881159455564952,
+    0.01543866842361842
+   ],
+   "second_order": [
+    0.1387463805601942,
+    0.0331450127862609,
+    0.008188916983847638,
+    0.0020411449936240636,
+    0.0005099060225186163,
+    0.00012745274234970692
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.3925751924689393e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -49.8730645491,
+    "computed": -49.873064549056075,
+    "error": 4.3925751924689393e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.391154106997419e-11,
+    "error": 4.391154106997419e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain10_hubbard_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: decapentaene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 66,
+   "one_norm": 130.46586,
+   "max_weight": 2,
+   "mean_weight": 1.696969696969697,
+   "diagonal_fraction": 0.45454545454545453,
+   "distinct_coefficients": 4,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 30,
+   "max_group_support": 20,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.08205128205128205,
+   "commutator_weight": 1147.6752521583999
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.574900458464981e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-14,
+    "error": 7.105427357601002e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.325825745,
+    "computed": -125.3258257454575,
+    "error": 4.574900458464981e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.chain10_hubbard_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: decapentaene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 46,
+   "one_norm": 74.51586,
+   "max_weight": 2,
+   "mean_weight": 2.0,
+   "diagonal_fraction": 0.21739130434782608,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 20,
+   "commuting_groups": 3,
+   "largest_group": 20,
+   "max_group_support": 20,
+   "qwc_groups": 3,
+   "anticommuting_density": 0.10048309178743961,
+   "commutator_weight": 625.2045287584001
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.574900458464981e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.325825745,
+    "computed": -125.3258257454575,
+    "error": 4.574900458464981e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring10_hubbard_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar [10]annulene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 70,
+   "one_norm": 135.5824,
+   "max_weight": 10,
+   "mean_weight": 2.1714285714285713,
+   "diagonal_fraction": 0.42857142857142855,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 40,
+   "commuting_groups": 4,
+   "largest_group": 30,
+   "max_group_support": 20,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.08281573498964803,
+   "commutator_weight": 1290.541502738
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.1255175397527637e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-14,
+    "error": 7.105427357601002e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha and Schulten beta(r); no intersite Coulomb",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.947609339,
+    "computed": -125.94760933921255,
+    "error": 2.1255175397527637e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.ring10_hubbard_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: planar [10]annulene, Hubbard twin (no intersite Coulomb) (Hubbard twin (no intersite Coulomb)), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "B",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 50,
+   "one_norm": 79.6324,
+   "max_weight": 10,
+   "mean_weight": 2.64,
+   "diagonal_fraction": 0.2,
+   "distinct_coefficients": 2,
+   "largest_equal_class": 40,
+   "commuting_groups": 4,
+   "largest_group": 16,
+   "max_group_support": 20,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.09795918367346938,
+   "commutator_weight": 710.816696738
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.1255175397527637e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -125.947609339,
+    "computed": -125.94760933921255,
+    "error": 2.1255175397527637e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, ground triplet 3A2' (D3h) (diradical), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 48,
+   "one_norm": 87.15555246439075,
+   "max_weight": 4,
+   "mean_weight": 2.0833333333333335,
+   "diagonal_fraction": 0.75,
+   "distinct_coefficients": 5,
+   "largest_equal_class": 12,
+   "commuting_groups": 4,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.1595744680851064,
+   "commutator_weight": 891.8805541200003
+  },
+  "spectrum": {
+   "e_min": -52.347590673681864,
+   "e_max": 38.24585646439077,
+   "spectral_norm": 52.347590673681864,
+   "spectral_norm_traceless": 71.75585646439072,
+   "lambda_over_norm": 1.2146123920580925
+  },
+  "trotter": {
+   "t": 0.036045811939214745,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.027894881422928067,
+    0.013903943534912146,
+    0.006942887876526357,
+    0.0034693900475186224,
+    0.0017342083503361298,
+    0.0008669858381878564
+   ],
+   "second_order": [
+    0.0016687526150925638,
+    0.00041514359013462187,
+    0.00010365931504029625,
+    2.5906935973458263e-05,
+    6.476240984470198e-06,
+    1.6190294375550815e-06
+   ],
+   "groups": 4
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.1088908397359774e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 9.251266419596504e-12,
+    "error": 9.251266419596504e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 9.947598300641403e-14,
+    "error": 9.947598300641403e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1948808725,
+    "computed": -51.19488087247891,
+    "error": 2.1088908397359774e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.100364326906856e-11,
+    "error": 2.100364326906856e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, ground triplet 3A2' (D3h) (diradical), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 28,
+   "one_norm": 25.941896133099643,
+   "max_weight": 4,
+   "mean_weight": 2.4285714285714284,
+   "diagonal_fraction": 0.5714285714285714,
+   "distinct_coefficients": 3,
+   "largest_equal_class": 12,
+   "commuting_groups": 4,
+   "largest_group": 16,
+   "max_group_support": 8,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.2222222222222222,
+   "commutator_weight": 166.2275882191889
+  },
+  "spectrum": {
+   "e_min": -51.86425006058452,
+   "e_max": -28.57373794898443,
+   "spectral_norm": 51.86425006058452,
+   "spectral_norm_traceless": 12.467873370513594,
+   "lambda_over_norm": 2.0806993592389214
+  },
+  "trotter": {
+   "t": 0.12110111911138945,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.30164940565380943,
+    0.14828523472503977,
+    0.07370980896075323,
+    0.03676770335249909,
+    0.01836453711604767,
+    0.00917774479601666
+   ],
+   "second_order": [
+    0.058420642086057455,
+    0.013796377183140937,
+    0.0034039483385991678,
+    0.0008482411915538689,
+    0.00021188983221637385,
+    5.296182184299975e-05
+   ],
+   "groups": 4
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.1088908397359774e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.9753088054130785e-12,
+    "error": 1.9753088054130785e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.7763568394002505e-15,
+    "error": 1.7763568394002505e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1948808725,
+    "computed": -51.19488087247891,
+    "error": 2.1088908397359774e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.1024959551141364e-11,
+    "error": 2.1024959551141364e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_1a1_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, singlet 1A1 geometry (planar C2v) (diradical), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 48,
+   "one_norm": 86.90141317759766,
+   "max_weight": 4,
+   "mean_weight": 2.0833333333333335,
+   "diagonal_fraction": 0.75,
+   "distinct_coefficients": 8,
+   "largest_equal_class": 8,
+   "commuting_groups": 4,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.1595744680851064,
+   "commutator_weight": 882.0615474017253
+  },
+  "spectrum": {
+   "e_min": -52.356217615431724,
+   "e_max": 38.129105177597694,
+   "spectral_norm": 52.356217615431724,
+   "spectral_norm_traceless": 71.63910517759766,
+   "lambda_over_norm": 1.2130443695822808
+  },
+  "trotter": {
+   "t": 0.036151226300191686,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.027769753087350604,
+    0.013840201619518206,
+    0.00691071423575368,
+    0.0034532265767682584,
+    0.0017261073293068291,
+    0.000862930490719366
+   ],
+   "second_order": [
+    0.0016620958460924157,
+    0.0004135144187317746,
+    0.00010325422122360534,
+    2.5805800116990588e-05,
+    6.450965622694584e-06,
+    1.6127111348798912e-06
+   ],
+   "groups": 4
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.6199488679121714e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 2.3447910280083306e-12,
+    "error": 2.3447910280083306e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 7.105427357601002e-15,
+    "error": 7.105427357601002e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1516856731,
+    "computed": -51.15168567314618,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.6199488679121714e-11,
+    "error": 4.6199488679121714e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_1a1_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, singlet 1A1 geometry (planar C2v) (diradical), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 32,
+   "one_norm": 25.938266988482752,
+   "max_weight": 4,
+   "mean_weight": 2.375,
+   "diagonal_fraction": 0.625,
+   "distinct_coefficients": 6,
+   "largest_equal_class": 8,
+   "commuting_groups": 4,
+   "largest_group": 20,
+   "max_group_support": 8,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.21774193548387097,
+   "commutator_weight": 167.96910622971527
+  },
+  "spectrum": {
+   "e_min": -51.566274744127725,
+   "e_max": -28.599523371017348,
+   "spectral_norm": 51.566274744127725,
+   "spectral_norm_traceless": 12.312294287864752,
+   "lambda_over_norm": 2.1066964760619826
+  },
+  "trotter": {
+   "t": 0.12111806293707825,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.2988679540125257,
+    0.146868296576247,
+    0.07299201861644425,
+    0.03640635334144134,
+    0.01818323868475169,
+    0.009086938640701854
+   ],
+   "second_order": [
+    0.05771211846664696,
+    0.013645768306818462,
+    0.0033679303634475918,
+    0.0008393385379803654,
+    0.00020967052924568297,
+    5.2407393555275454e-05
+   ],
+   "groups": 4
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.618527782440651e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.7898571513796924e-11,
+    "error": 1.7898571513796924e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 3.552713678800501e-15,
+    "error": 3.552713678800501e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -51.1516856731,
+    "computed": -51.15168567314618,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 4.618527782440651e-11,
+    "error": 4.618527782440651e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_1b1_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, singlet 1B1 geometry (CH2 twisted 90\u00b0) (diradical), site basis; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "C",
+   "triplet, degenerate with a singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 44,
+   "one_norm": 82.40597567326279,
+   "max_weight": 4,
+   "mean_weight": 2.090909090909091,
+   "diagonal_fraction": 0.8181818181818182,
+   "distinct_coefficients": 7,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 36,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.1226215644820296,
+   "commutator_weight": 606.0758637366589
+  },
+  "spectrum": {
+   "e_min": -51.48246649292391,
+   "e_max": 38.204507673262825,
+   "spectral_norm": 51.48246649292391,
+   "spectral_norm_traceless": 71.71450767326277,
+   "lambda_over_norm": 1.1490837537184417
+  },
+  "trotter": {
+   "t": 0.038123359719034376,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.027312286423357892,
+    0.013620465530202372,
+    0.006803867512826325,
+    0.0034006524961184004,
+    0.0017000441935431248,
+    0.000849956337056709
+   ],
+   "second_order": [
+    0.0017073724801660445,
+    0.00042481786078809024,
+    0.00010607888928717773,
+    2.6511889377761695e-05,
+    6.627483027927253e-06,
+    1.6568401785628344e-06
+   ],
+   "groups": 3
+  },
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 3.721822849911405e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.721822849911405e-11,
+    "error": 3.721822849911405e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 2.2737367544323206e-13,
+    "error": 2.2737367544323206e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.3996636639656593e-17,
+    "error": 2.3996636639656593e-17,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -50.1602811999,
+    "computed": -50.160281199928605,
+    "error": 2.8606450541701633e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.865618853320484e-11,
+    "error": 2.865618853320484e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.tmm_1b1_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: trimethylenemethane, singlet 1B1 geometry (CH2 twisted 90\u00b0) (diradical), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "C",
+   "triplet, degenerate with a singlet"
+  ],
+  "structure": {
+   "n_qubits": 8,
+   "n_terms": 32,
+   "one_norm": 21.449695436492043,
+   "max_weight": 4,
+   "mean_weight": 2.375,
+   "diagonal_fraction": 0.75,
+   "distinct_coefficients": 5,
+   "largest_equal_class": 8,
+   "commuting_groups": 3,
+   "largest_group": 24,
+   "max_group_support": 8,
+   "qwc_groups": 5,
+   "anticommuting_density": 0.1693548387096774,
+   "commutator_weight": 106.36300240923889
+  },
+  "spectrum": {
+   "e_min": -50.160281199928704,
+   "e_max": -29.68566229191343,
+   "spectral_norm": 50.160281199928704,
+   "spectral_norm_traceless": 11.143733625586194,
+   "lambda_over_norm": 1.924821263426756
+  },
+  "trotter": {
+   "t": 0.14646327556917424,
+   "r": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "first_order": [
+    0.3775749519565099,
+    0.18425901568238484,
+    0.09152372360769939,
+    0.04566605625619111,
+    0.022815652887204944,
+    0.011404286450962801
+   ],
+   "second_order": [
+    0.08796855802711503,
+    0.02045638231433964,
+    0.0050293498127706214,
+    0.001252197297992021,
+    0.0003127304416670998,
+    7.816271712023211e-05
+   ],
+   "groups": 3
+  },
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 2.8634872251132037e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 7.958078640513122e-12,
+    "error": 7.958078640513122e-12,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 2.6645352591003757e-15,
+    "error": 2.6645352591003757e-15,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -50.1602811999,
+    "computed": -50.160281199928605,
+    "error": 2.8606450541701633e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 2.8634872251132037e-11,
+    "error": 2.8634872251132037e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.m_xylylene_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: m-xylylene (diradical), site basis; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 168,
+   "one_norm": 259.377326100549,
+   "max_weight": 6,
+   "mean_weight": 2.119047619047619,
+   "diagonal_fraction": 0.8095238095238095,
+   "distinct_coefficients": 9,
+   "largest_equal_class": 40,
+   "commuting_groups": 4,
+   "largest_group": 136,
+   "max_group_support": 16,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.071285999429712,
+   "commutator_weight": 3976.760335247007
+  },
+  "spectrum": {
+   "e_min": -109.51660220312839,
+   "e_max": 150.9114061005495,
+   "spectral_norm": 150.9114061005495,
+   "spectral_norm_traceless": 217.93140610054914,
+   "lambda_over_norm": 1.1901787389967904
+  },
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.509956852416508e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.509956852416508e-10,
+    "error": 4.509956852416508e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 8.100187187665142e-13,
+    "error": 8.100187187665142e-13,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.48860367,
+    "computed": -107.48860367001102,
+    "error": 1.1013412404281553e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 6.761524673493113e-11,
+    "error": 6.761524673493113e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.m_xylylene_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: m-xylylene (diradical), site basis, BLISS shift of least one-norm; 8 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "C",
+   "triplet"
+  ],
+  "structure": {
+   "n_qubits": 16,
+   "n_terms": 112,
+   "one_norm": 86.02919945583511,
+   "max_weight": 6,
+   "mean_weight": 2.3214285714285716,
+   "diagonal_fraction": 0.7142857142857143,
+   "distinct_coefficients": 7,
+   "largest_equal_class": 32,
+   "commuting_groups": 4,
+   "largest_group": 80,
+   "max_group_support": 16,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.0990990990990991,
+   "commutator_weight": 954.8960798960339
+  },
+  "spectrum": {
+   "e_min": -107.48860367006753,
+   "e_max": -42.853642055443736,
+   "spectral_norm": 107.48860367006753,
+   "spectral_norm_traceless": 34.643331866752796,
+   "lambda_over_norm": 2.4832830683470526
+  },
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 6.743050562363351e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 3.511502200126415e-11,
+    "error": 3.511502200126415e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -107.48860367,
+    "computed": -107.48860367001102,
+    "error": 1.1013412404281553e-11,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+    "reference": 0.0,
+    "computed": 6.743050562363351e-11,
+    "error": 6.743050562363351e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.naphthalene_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: naphthalene (idealised) (naphthalene/azulene symmetry pair), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "D",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 254,
+   "one_norm": 371.576208214425,
+   "max_weight": 3,
+   "mean_weight": 2.047244094488189,
+   "diagonal_fraction": 0.8267716535433071,
+   "distinct_coefficients": 10,
+   "largest_equal_class": 56,
+   "commuting_groups": 4,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.05377983878497401,
+   "commutator_weight": 6361.175787163701
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 4.249613994034007e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.249613994034007e-10,
+    "error": 4.249613994034007e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 1.7337242752546445e-12,
+    "error": 1.7337242752546445e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 2.842170943040401e-14,
+    "error": 2.842170943040401e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -138.306932591,
+    "computed": -138.3069325909145,
+    "error": 8.549250196665525e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.naphthalene_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: naphthalene (idealised) (naphthalene/azulene symmetry pair), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "D",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 178,
+   "one_norm": 127.55755141301765,
+   "max_weight": 3,
+   "mean_weight": 2.1797752808988764,
+   "diagonal_fraction": 0.7528089887640449,
+   "distinct_coefficients": 8,
+   "largest_equal_class": 44,
+   "commuting_groups": 4,
+   "largest_group": 134,
+   "max_group_support": 20,
+   "qwc_groups": 7,
+   "anticommuting_density": 0.07160540849362027,
+   "commutator_weight": 1632.6797919813607
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 8.549250196665525e-11,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 4.4579451241588686e-11,
+    "error": 4.4579451241588686e-11,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.4210854715202004e-14,
+    "error": 1.4210854715202004e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -138.306932591,
+    "computed": -138.3069325909145,
+    "error": 8.549250196665525e-11,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.azulene_site",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: azulene (idealised) (naphthalene/azulene symmetry pair), site basis; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964"
+  ],
+  "tags": [
+   "ppp_pack",
+   "site",
+   "D",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 254,
+   "one_norm": 370.4443537521885,
+   "max_weight": 9,
+   "mean_weight": 2.141732283464567,
+   "diagonal_fraction": 0.8267716535433071,
+   "distinct_coefficients": 15,
+   "largest_equal_class": 44,
+   "commuting_groups": 4,
+   "largest_group": 210,
+   "max_group_support": 20,
+   "qwc_groups": 9,
+   "anticommuting_density": 0.05377983878497401,
+   "commutator_weight": 6351.332910283494
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "independent",
+  "check_summary": "FCIDUMP rebuild; parameters; PySCF FCI",
+  "verified": true,
+  "max_deviation": 1.8849277694243938e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.8849277694243938e-10,
+    "error": 1.8849277694243938e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "term by term against the zoo's own Jordan-Wigner map of the FCIDUMP integrals (eV)",
+    "reference": 0.0,
+    "computed": 3.083755473198835e-12,
+    "error": 3.083755473198835e-12,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "integrals reproduce U, alpha, Schulten beta(r) and Ohno gamma(r) on a planar geometry",
+    "reference": 0.0,
+    "computed": 5.684341886080802e-14,
+    "error": 5.684341886080802e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -137.184394083,
+    "computed": -137.1843940828517,
+    "error": 1.483044798078481e-10,
+    "passed": true
+   }
+  ]
+ },
+ {
+  "name": "ppp_pack.azulene_bliss",
+  "family": "pi-electron",
+  "collection": "ppp_pack",
+  "description": "PPP pack v1.1: azulene (idealised) (naphthalene/azulene symmetry pair), site basis, BLISS shift of least one-norm; 10 sites, Schulten-1976 parameters, eV, spin-block JW",
+  "references": [
+   "Schulten1976",
+   "PariserParr1953",
+   "Pople1953",
+   "Ohno1964",
+   "Loaiza2023"
+  ],
+  "tags": [
+   "ppp_pack",
+   "bliss",
+   "D",
+   "singlet"
+  ],
+  "structure": {
+   "n_qubits": 20,
+   "n_terms": 206,
+   "one_norm": 130.97940051983488,
+   "max_weight": 9,
+   "mean_weight": 2.2718446601941746,
+   "diagonal_fraction": 0.7864077669902912,
+   "distinct_coefficients": 13,
+   "largest_equal_class": 44,
+   "commuting_groups": 4,
+   "largest_group": 162,
+   "max_group_support": 20,
+   "qwc_groups": 9,
+   "anticommuting_density": 0.06554582050674876,
+   "commutator_weight": 1717.7483586448482
+  },
+  "spectrum": {},
+  "trotter": {},
+  "check_level": "exact",
+  "check_summary": "BLISS identity; PySCF FCI",
+  "verified": true,
+  "max_deviation": 1.6513013179064728e-10,
+  "checks": [
+   {
+    "level": "consistency",
+    "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+    "reference": 0.0,
+    "computed": 1.6513013179064728e-10,
+    "error": 1.6513013179064728e-10,
+    "passed": true
+   },
+   {
+    "level": "consistency",
+    "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+    "reference": 0.0,
+    "computed": 0.0,
+    "error": 0.0,
+    "passed": true
+   },
+   {
+    "level": "exact",
+    "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+    "reference": 0.0,
+    "computed": 1.2434497875801753e-14,
+    "error": 1.2434497875801753e-14,
+    "passed": true
+   },
+   {
+    "level": "independent",
+    "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+    "reference": -137.184394083,
+    "computed": -137.1843940828517,
+    "error": 1.483044798078481e-10,
+    "passed": true
+   }
+  ]
+ }
+]

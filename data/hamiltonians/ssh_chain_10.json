@@ -1,0 +1,118 @@
+{
+ "name": "ssh_chain_10",
+ "family": "lattice-fermion",
+ "collection": "core",
+ "description": "Su-Schrieffer-Heeger chain, 5 cells, v = 0.5, w = 1 (topological)",
+ "references": [
+  "SSH1979"
+ ],
+ "n_qubits": 10,
+ "constant": 0.0,
+ "terms": [
+  [
+   -0.25,
+   "X0 X1"
+  ],
+  [
+   -0.25,
+   "Y0 Y1"
+  ],
+  [
+   -0.5,
+   "X1 X2"
+  ],
+  [
+   -0.5,
+   "Y1 Y2"
+  ],
+  [
+   -0.25,
+   "X2 X3"
+  ],
+  [
+   -0.25,
+   "Y2 Y3"
+  ],
+  [
+   -0.5,
+   "X3 X4"
+  ],
+  [
+   -0.5,
+   "Y3 Y4"
+  ],
+  [
+   -0.25,
+   "X4 X5"
+  ],
+  [
+   -0.25,
+   "Y4 Y5"
+  ],
+  [
+   -0.5,
+   "X5 X6"
+  ],
+  [
+   -0.5,
+   "Y5 Y6"
+  ],
+  [
+   -0.25,
+   "X6 X7"
+  ],
+  [
+   -0.25,
+   "Y6 Y7"
+  ],
+  [
+   -0.5,
+   "X7 X8"
+  ],
+  [
+   -0.5,
+   "Y7 Y8"
+  ],
+  [
+   -0.25,
+   "X8 X9"
+  ],
+  [
+   -0.25,
+   "Y8 Y9"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 10,
+  "n_terms": 18,
+  "one_norm": 6.5,
+  "max_weight": 2,
+  "mean_weight": 2.0,
+  "diagonal_fraction": 0.0,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 10,
+  "commuting_groups": 2,
+  "largest_group": 10,
+  "max_group_support": 10,
+  "qwc_groups": 2,
+  "anticommuting_density": 0.10457516339869281,
+  "commutator_weight": 4.0
+ },
+ "spectrum": {
+  "e_min": -4.469490344005444,
+  "e_max": 4.4694903440054325,
+  "spectral_norm": 4.469490344005444,
+  "spectral_norm_traceless": 4.469490344005444,
+  "lambda_over_norm": 1.4543045179005498
+ },
+ "checks": [
+  {
+   "level": "exact",
+   "method": "free fermions (single-particle SSH matrix)",
+   "reference": -4.469490344005434,
+   "computed": -4.469490344005444,
+   "error": 9.769962616701378e-15,
+   "passed": true
+  }
+ ]
+}

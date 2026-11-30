@@ -1,0 +1,106 @@
+{
+ "name": "ppp_pack.chain2_bliss",
+ "family": "pi-electron",
+ "collection": "ppp_pack",
+ "description": "PPP pack v1.1: ethylene (polyene chain), site basis, BLISS shift of least one-norm; 2 sites, Schulten-1976 parameters, eV, spin-block JW",
+ "references": [
+  "Schulten1976",
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964",
+  "Loaiza2023"
+ ],
+ "n_qubits": 4,
+ "constant": -20.605113545947134,
+ "terms": [
+  [
+   -1.375435,
+   "X0 X1"
+  ],
+  [
+   -1.375435,
+   "Y0 Y1"
+  ],
+  [
+   0.8574432270264314,
+   "Z0 Z2"
+  ],
+  [
+   0.8574432270264314,
+   "Z1 Z3"
+  ],
+  [
+   -1.375435,
+   "X2 X3"
+  ],
+  [
+   -1.375435,
+   "Y2 Y3"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 4,
+  "n_terms": 6,
+  "one_norm": 7.216626454052863,
+  "max_weight": 2,
+  "mean_weight": 2.0,
+  "diagonal_fraction": 0.3333333333333333,
+  "distinct_coefficients": 2,
+  "largest_equal_class": 4,
+  "commuting_groups": 2,
+  "largest_group": 4,
+  "max_group_support": 4,
+  "qwc_groups": 3,
+  "anticommuting_density": 0.5333333333333333,
+  "commutator_weight": 18.869718799441593
+ },
+ "spectrum": {
+  "e_min": -26.367923500985903,
+  "e_max": -14.842303590908362,
+  "spectral_norm": 26.367923500985903,
+  "spectral_norm_traceless": 5.762809955038772,
+  "lambda_over_norm": 1.2522756277504745
+ },
+ "checks": [
+  {
+   "level": "consistency",
+   "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+   "reference": 0.0,
+   "computed": 4.7133852376646246e-11,
+   "error": 4.7133852376646246e-11,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+   "reference": 0.0,
+   "computed": 8.881784197001252e-16,
+   "error": 8.881784197001252e-16,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+   "reference": -26.367923501,
+   "computed": -26.367923500985903,
+   "error": 1.4097167877480388e-11,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+   "reference": 0.0,
+   "computed": 1.4097167877480388e-11,
+   "error": 1.4097167877480388e-11,
+   "passed": true
+  }
+ ]
+}

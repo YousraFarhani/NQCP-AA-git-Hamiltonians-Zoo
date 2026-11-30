@@ -1,0 +1,107 @@
+{
+ "name": "ising_chain_8",
+ "family": "spin",
+ "collection": "core",
+ "description": "Transverse-field Ising chain, 8 sites, open, J = 1, h = 1",
+ "references": [
+  "Ising1925",
+  "Pfeuty1970"
+ ],
+ "n_qubits": 8,
+ "constant": 0.0,
+ "terms": [
+  [
+   -1.0,
+   "X0"
+  ],
+  [
+   -1.0,
+   "X1"
+  ],
+  [
+   -1.0,
+   "X2"
+  ],
+  [
+   -1.0,
+   "X3"
+  ],
+  [
+   -1.0,
+   "X4"
+  ],
+  [
+   -1.0,
+   "X5"
+  ],
+  [
+   -1.0,
+   "X6"
+  ],
+  [
+   -1.0,
+   "X7"
+  ],
+  [
+   -1.0,
+   "Z0 Z1"
+  ],
+  [
+   -1.0,
+   "Z1 Z2"
+  ],
+  [
+   -1.0,
+   "Z2 Z3"
+  ],
+  [
+   -1.0,
+   "Z3 Z4"
+  ],
+  [
+   -1.0,
+   "Z4 Z5"
+  ],
+  [
+   -1.0,
+   "Z5 Z6"
+  ],
+  [
+   -1.0,
+   "Z6 Z7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 15,
+  "one_norm": 15.0,
+  "max_weight": 2,
+  "mean_weight": 1.4666666666666666,
+  "diagonal_fraction": 0.4666666666666667,
+  "distinct_coefficients": 1,
+  "largest_equal_class": 15,
+  "commuting_groups": 2,
+  "largest_group": 8,
+  "max_group_support": 8,
+  "qwc_groups": 2,
+  "anticommuting_density": 0.13333333333333333,
+  "commutator_weight": 28.0
+ },
+ "spectrum": {
+  "e_min": -9.837951447459444,
+  "e_max": 9.837951447459416,
+  "spectral_norm": 9.837951447459444,
+  "spectral_norm_traceless": 9.837951447459444,
+  "lambda_over_norm": 1.5247076670492825
+ },
+ "checks": [
+  {
+   "level": "exact",
+   "method": "free fermions (Majorana, Pfeuty 1970)",
+   "reference": -9.837951447459421,
+   "computed": -9.837951447459444,
+   "error": 2.3092638912203256e-14,
+   "passed": true
+  }
+ ]
+}

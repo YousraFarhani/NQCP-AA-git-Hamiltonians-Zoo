@@ -1,0 +1,121 @@
+{
+ "name": "mol_H2",
+ "family": "ab-initio",
+ "collection": "core",
+ "description": "H2, STO-3G, 2 electrons in 2 orbitals",
+ "references": [
+  "Hehre1969",
+  "PySCF2020",
+  "OpenFermion2020",
+  "JordanWigner1928"
+ ],
+ "n_qubits": 4,
+ "constant": -0.09886396933545805,
+ "terms": [
+  [
+   0.1711977490343296,
+   "Z0"
+  ],
+  [
+   0.17119774903432983,
+   "Z1"
+  ],
+  [
+   -0.22278593040418437,
+   "Z2"
+  ],
+  [
+   -0.22278593040418437,
+   "Z3"
+  ],
+  [
+   0.16862219158920944,
+   "Z0 Z1"
+  ],
+  [
+   0.12054482205301793,
+   "Z0 Z2"
+  ],
+  [
+   0.16586702410589194,
+   "Z0 Z3"
+  ],
+  [
+   0.16586702410589194,
+   "Z1 Z2"
+  ],
+  [
+   0.12054482205301793,
+   "Z1 Z3"
+  ],
+  [
+   0.17434844185575663,
+   "Z2 Z3"
+  ],
+  [
+   -0.04532220205287396,
+   "X0 X1 Y2 Y3"
+  ],
+  [
+   0.04532220205287396,
+   "X0 Y1 Y2 X3"
+  ],
+  [
+   0.04532220205287396,
+   "Y0 X1 X2 Y3"
+  ],
+  [
+   -0.04532220205287396,
+   "Y0 Y1 X2 X3"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 4,
+  "n_terms": 14,
+  "one_norm": 1.88505049285131,
+  "max_weight": 4,
+  "mean_weight": 2.2857142857142856,
+  "diagonal_fraction": 0.7142857142857143,
+  "distinct_coefficients": 7,
+  "largest_equal_class": 4,
+  "commuting_groups": 2,
+  "largest_group": 10,
+  "max_group_support": 4,
+  "qwc_groups": 5,
+  "anticommuting_density": 0.17582417582417584,
+  "commutator_weight": 0.28569932680075294
+ },
+ "spectrum": {
+  "e_min": -1.1372701746609017,
+  "e_max": 0.9201067191670371,
+  "spectral_norm": 1.1372701746609017,
+  "spectral_norm_traceless": 1.0384062053254437,
+  "lambda_over_norm": 1.8153305355687106
+ },
+ "checks": [
+  {
+   "level": "independent",
+   "method": "agrees with OpenFermion's Jordan-Wigner map (it truncates below 1e-8)",
+   "reference": 0.0,
+   "computed": 1.1102230246251565e-16,
+   "error": 1.1102230246251565e-16,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "<HF|H|HF> equals the PySCF Hartree-Fock energy",
+   "reference": -1.1166843870853405,
+   "computed": -1.11668438708534,
+   "error": 4.440892098500626e-16,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "ground state in the (N_alpha, N_beta) sector equals PySCF FCI",
+   "reference": -1.137270174660903,
+   "computed": -1.137270174660902,
+   "error": 1.1102230246251565e-15,
+   "passed": true
+  }
+ ]
+}

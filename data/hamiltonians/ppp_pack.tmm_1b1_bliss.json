@@ -1,0 +1,210 @@
+{
+ "name": "ppp_pack.tmm_1b1_bliss",
+ "family": "pi-electron",
+ "collection": "ppp_pack",
+ "description": "PPP pack v1.1: trimethylenemethane, singlet 1B1 geometry (CH2 twisted 90\u00b0) (diradical), site basis, BLISS shift of least one-norm; 4 sites, Schulten-1976 parameters, eV, spin-block JW",
+ "references": [
+  "Schulten1976",
+  "PariserParr1953",
+  "Pople1953",
+  "Ohno1964",
+  "Loaiza2023"
+ ],
+ "n_qubits": 8,
+ "constant": -40.829395917499625,
+ "terms": [
+  [
+   -1.3364335,
+   "X0 Z1 X2"
+  ],
+  [
+   -1.3364335,
+   "X0 Z1 Z2 X3"
+  ],
+  [
+   -1.3364335,
+   "Y0 Z1 Y2"
+  ],
+  [
+   -1.3364335,
+   "Y0 Z1 Z2 Y3"
+  ],
+  [
+   0.07723472014102595,
+   "Z0 Z2"
+  ],
+  [
+   0.07723472014102595,
+   "Z0 Z3"
+  ],
+  [
+   0.9526510206250807,
+   "Z0 Z4"
+  ],
+  [
+   0.07723472014102595,
+   "Z0 Z6"
+  ],
+  [
+   0.07723472014102595,
+   "Z0 Z7"
+  ],
+  [
+   -0.5365651836613035,
+   "Z1 Z2"
+  ],
+  [
+   -0.5365651836613035,
+   "Z1 Z3"
+  ],
+  [
+   0.9526510206250807,
+   "Z1 Z5"
+  ],
+  [
+   -0.5365651836613035,
+   "Z1 Z6"
+  ],
+  [
+   -0.5365651836613035,
+   "Z1 Z7"
+  ],
+  [
+   -0.5093060308932706,
+   "Z2 Z3"
+  ],
+  [
+   0.07723472014102595,
+   "Z2 Z4"
+  ],
+  [
+   -0.5365651836613035,
+   "Z2 Z5"
+  ],
+  [
+   0.9526510206250807,
+   "Z2 Z6"
+  ],
+  [
+   -0.5093060308932706,
+   "Z2 Z7"
+  ],
+  [
+   0.07723472014102595,
+   "Z3 Z4"
+  ],
+  [
+   -0.5365651836613035,
+   "Z3 Z5"
+  ],
+  [
+   -0.5093060308932706,
+   "Z3 Z6"
+  ],
+  [
+   0.9526510206250807,
+   "Z3 Z7"
+  ],
+  [
+   -1.3364335,
+   "X4 Z5 X6"
+  ],
+  [
+   -1.3364335,
+   "X4 Z5 Z6 X7"
+  ],
+  [
+   -1.3364335,
+   "Y4 Z5 Y6"
+  ],
+  [
+   -1.3364335,
+   "Y4 Z5 Z6 Y7"
+  ],
+  [
+   0.07723472014102595,
+   "Z4 Z6"
+  ],
+  [
+   0.07723472014102595,
+   "Z4 Z7"
+  ],
+  [
+   -0.5365651836613035,
+   "Z5 Z6"
+  ],
+  [
+   -0.5365651836613035,
+   "Z5 Z7"
+  ],
+  [
+   -0.5093060308932706,
+   "Z6 Z7"
+  ]
+ ],
+ "structure": {
+  "n_qubits": 8,
+  "n_terms": 32,
+  "one_norm": 21.449695436492043,
+  "max_weight": 4,
+  "mean_weight": 2.375,
+  "diagonal_fraction": 0.75,
+  "distinct_coefficients": 5,
+  "largest_equal_class": 8,
+  "commuting_groups": 3,
+  "largest_group": 24,
+  "max_group_support": 8,
+  "qwc_groups": 5,
+  "anticommuting_density": 0.1693548387096774,
+  "commutator_weight": 106.36300240923889
+ },
+ "spectrum": {
+  "e_min": -50.160281199928704,
+  "e_max": -29.68566229191343,
+  "spectral_norm": 50.160281199928704,
+  "spectral_norm_traceless": 11.143733625586194,
+  "lambda_over_norm": 1.924821263426756
+ },
+ "checks": [
+  {
+   "level": "consistency",
+   "method": "file matches index.csv (terms, diagonal terms, distinct |c|, weight, one-norm, identity)",
+   "reference": 0.0,
+   "computed": 7.958078640513122e-12,
+   "error": 7.958078640513122e-12,
+   "passed": true
+  },
+  {
+   "level": "consistency",
+   "method": "audit: real, Hermitian, N_up and N_down conserved (bound on ||[H,N_s]||)",
+   "reference": 0.0,
+   "computed": 0.0,
+   "error": 0.0,
+   "passed": true
+  },
+  {
+   "level": "exact",
+   "method": "BLISS = site + a(N - Ne) + b(N^2 - Ne^2), (a, b) from the header: equal on the sector at any size",
+   "reference": 0.0,
+   "computed": 2.6645352591003757e-15,
+   "error": 2.6645352591003757e-15,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "PySCF FCI on the FCIDUMP equals E0 of index.csv (12 digits)",
+   "reference": -50.1602811999,
+   "computed": -50.160281199928605,
+   "error": 2.8606450541701633e-11,
+   "passed": true
+  },
+  {
+   "level": "independent",
+   "method": "sector E0 and Emax of this file equal index.csv (max deviation)",
+   "reference": 0.0,
+   "computed": 2.8634872251132037e-11,
+   "error": 2.8634872251132037e-11,
+   "passed": true
+  }
+ ]
+}
