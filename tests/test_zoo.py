@@ -19,8 +19,8 @@ def test_instance_verifies(name):
 
 def test_catalogue_size_and_families():
     assert len(hamzoo.names(collection="core")) == 41
-    assert len(hamzoo.names(collection="ppp_pack")) == 39
-    assert hamzoo.collections() == {"core": 41, "ppp_pack": 39}
+    assert len(hamzoo.names(collection="ppp_pack")) == 25
+    assert hamzoo.collections() == {"core": 41, "ppp_pack": 25}
     assert {hamzoo.info(n)["family"] for n in hamzoo.names()} == set(hamzoo.FAMILIES)
 
 
@@ -141,7 +141,7 @@ def test_export_core_instances(name):
 def test_fcidump_reader_matches_pyscf():
     tools = pytest.importorskip("pyscf.tools.fcidump")
     from pyscf import ao2mo
-    for sid in ("chain4", "tmm_1b1", "azulene"):
+    for sid in ("chain4", "m_xylylene", "azulene"):
         a = ppp_pack.fcidump(sid)
         b = tools.read(str(ppp_pack.PACK_DIR / "fcidump" / f"{sid}.fcidump"), verbose=0)
         assert np.array_equal(a["h1"], b["H1"]) and a["ecore"] == b["ECORE"]

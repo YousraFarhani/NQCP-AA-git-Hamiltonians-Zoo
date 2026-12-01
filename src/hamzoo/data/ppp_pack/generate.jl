@@ -4,8 +4,7 @@
 # Run from this folder:  julia --project=. generate.jl
 #
 # All models use the Schulten 1976 PPP parameters (U 11.13 eV, alpha -11.16 eV, Ohno
-# Coulomb, distance-dependent hopping).  The Hubbard twins are the same models with the
-# intersite Coulomb set to zero.  ConjuGate is pinned in Manifest.toml (v0.19.0, f0fdfd0).
+# Coulomb, distance-dependent hopping).  ConjuGate is pinned in Manifest.toml (v0.19.0, f0fdfd0).
 
 using ConjuGate, KrylovKit, LinearAlgebra, SparseArrays, Printf
 
@@ -26,25 +25,8 @@ struct System
     huckel::Bool             # also write the Hückel-basis file
 end
 
-# `twisted_bond`: index of a bond (in the sorted order of `g.bonds`) whose CH2 group is turned
-# by 90°; its π overlap is zero, so its hopping is 0 and the others keep the Schulten law.
-function model(g, id; hubbard=false, twisted_bond=nothing)
-    kw = hubbard ? (; coulomb=0) : (;)
-    if twisted_bond !== nothing
-        hop = [ConjuGate.schulten(norm(g.coords[i, :] - g.coords[j, :])) for (i, j) in g.bonds]
-        hop[twisted_bond] = 0.0
-        kw = (; kw..., hopping=hop)
-    end
-    return (nu, nd) -> ppp(g, P; name=id, num_up=nu, num_down=nd, kw...)
-end
-
-# Trimethylenemethane: central carbon at the origin, bond 1 along +y (length r1), bonds 2 and 3
-# at ±θ from +y (length r2).  Values from Slipchenko & Krylov, J. Chem. Phys. 118, 6874 (2003)
-# Fig. 4a and J. Chem. Phys. 117, 4694 (2002) Fig. 6.
-function tmm_geometry(r1, r2, θdeg, name)
-    s, c = sind(θdeg), cosd(θdeg)
-    coords = [0.0 0.0 0.0; 0.0 r1 0.0; r2*s r2*c 0.0; -r2*s r2*c 0.0]
-    return Geometry(coords, [(1, 2), (1, 3), (1, 4)], name)
+function model(g, id)
+    return (nu, nd) -> ppp(g, P; name=id, num_up=nu, num_down=nd)
 end
 
 # m-xylylene by the rule of Döhnert & Koutecký, J. Am. Chem. Soc. 102, 1789 (1980), entry 20:
@@ -110,24 +92,6 @@ function systems()
         src = "ConjuGate ring($N; bond_length=1.40)"
         push!(s, System("ring$N", "A2", RING_NAMES[N], src, model(g, "ring$N"), N == 6))
     end
-    for (kind, N) in (("chain", 4), ("ring", 4), ("chain", 10), ("ring", 10))
-        g = kind == "chain" ? chain(N; bond_length=CHAIN_BONDS) : ring(N; bond_length=RING_BOND)
-        id = "$(kind)$(N)_hubbard"
-        base = kind == "chain" ? CHAIN_NAMES[N] : RING_NAMES[N]
-        src = kind == "chain" ? "ConjuGate chain($N; bond_length=(1.35, 1.46))" :
-              "ConjuGate ring($N; bond_length=1.40)"
-        push!(s, System(id, "B", "$base, Hubbard twin (no intersite Coulomb)", src,
-                        model(g, id; hubbard=true), false))
-    end
-    push!(s, System("tmm", "C", "trimethylenemethane, ground triplet 3A2' (D3h)",
-                    "D3h, C–C 1.4074 Å, CCSD(T)/cc-pVTZ (Slipchenko & Krylov 2003, Fig. 4a)",
-                    model(tmm_geometry(1.4074, 1.4074, 120.0, "tmm"), "tmm"), false))
-    push!(s, System("tmm_1a1", "C", "trimethylenemethane, singlet 1A1 geometry (planar C2v)",
-                    "planar C2v, C–C 1.3384 + 2 × 1.4526 Å, 120.90°, SF-DFT/6-31G* (Slipchenko & Krylov 2002, Fig. 6)",
-                    model(tmm_geometry(1.3384, 1.4526, 120.90, "tmm_1a1"), "tmm_1a1"), false))
-    push!(s, System("tmm_1b1", "C", "trimethylenemethane, singlet 1B1 geometry (CH2 twisted 90°)",
-                    "C2v twisted, C–C 1.4818 (twisted, hopping 0) + 2 × 1.3743 Å, 119.21°, SF-DFT/6-31G* (Slipchenko & Krylov 2002, Fig. 6)",
-                    model(tmm_geometry(1.4818, 1.3743, 119.21, "tmm_1b1"), "tmm_1b1"; twisted_bond=1), false))
     push!(s, System("m_xylylene", "C", "m-xylylene",
                     "hexagon 1.40 Å + radial CH2 at 1.40 Å (Döhnert & Koutecký 1980, entry 20)",
                     model(m_xylylene_geometry(), "m_xylylene"), false))

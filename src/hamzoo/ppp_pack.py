@@ -1,4 +1,4 @@
-"""The PPP Pauli pack (v1.1): 19 pi-electron systems, 39 Hamiltonian files.
+"""The PPP Pauli pack (v1.1): 12 pi-electron systems, 25 Hamiltonian files.
 
 The files are shipped byte for byte as released (``data/ppp_pack``), so structure and
 parameters are exactly those of the pack: Schulten-1976 PPP parameters in eV, spin-block

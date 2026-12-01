@@ -85,9 +85,7 @@ def main():
 
 PACK_SHORT = {"chain2": "ethylene", "chain4": "butadiene", "chain6": "hexatriene", "chain8": "octatetraene",
               "chain10": "decapentaene", "ring4": "cyclobutadiene", "ring6": "benzene", "ring8": "[8]annulene",
-              "ring10": "[10]annulene", "chain4_hubbard": "butadiene, Hubbard", "ring4_hubbard": "cyclobutadiene, Hubbard",
-              "chain10_hubbard": "decapentaene, Hubbard", "ring10_hubbard": "[10]annulene, Hubbard",
-              "tmm": "TMM, $D_{3h}$", "tmm_1a1": "TMM, $^1A_1$ geometry", "tmm_1b1": "TMM, $^1B_1$ geometry",
+              "ring10": "[10]annulene",
               "m_xylylene": "$m$-xylylene", "naphthalene": "naphthalene", "azulene": "azulene"}
 
 def write_pack_table(rows):
@@ -173,7 +171,7 @@ def write_tables(rows):
     with open(os.path.join(ROOT, "data", "verification.json")) as fh:
         PACK_CHECKS = sum(len(v["checks"]) for v in json.load(fh).values() if v.get("collection") == "ppp_pack")
     out += ["\\midrule", f"core total & {len(rows)} & 4--20 & {nchk} checks, all pass \\\\",
-            f"PPP Pauli pack (Sec.~\\ref{{sec:pack}}) & 39 & 4--20 & exact, independent; {PACK_CHECKS} checks, all pass \\\\",
+            f"PPP Pauli pack (Sec.~\\ref{{sec:pack}}) & 25 & 4--20 & exact, independent; {PACK_CHECKS} checks, all pass \\\\",
             "\\bottomrule", "\\end{tabular}"]
     open(os.path.join(ROOT, "paper", "tables", "families.tex"), "w").write("\n".join(out))
 

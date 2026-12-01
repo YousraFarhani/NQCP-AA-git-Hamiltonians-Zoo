@@ -1,6 +1,6 @@
 # Hamiltonians-Zoo
 
-**A dataset of 80 qubit Hamiltonians for benchmarking quantum simulation**
+**A dataset of 66 qubit Hamiltonians for benchmarking quantum simulation**
 
 Every Hamiltonian comes ready to use: one documented convention, its symmetry sector, an exact ground-state energy validated against an independent reference, and a profile of the properties that set its simulation cost (commuting groups, pauli 1-norm, locality, diagonal fraction, coefficient diversity, exact product-formula Trotter errors, commutator weight). 
 
@@ -25,7 +25,7 @@ H.matrix()                             # scipy sparse matrix
 hamzoo.structure(H)                    # commuting groups, 1-norm, diagonal fraction, ...
 
 hamzoo.names("ab-initio")              # all molecules
-hamzoo.names(collection="ppp_pack")    # the 39 PPP-pack Hamiltonians
+hamzoo.names(collection="ppp_pack")    # the 25 PPP-pack Hamiltonians
 hamzoo.export_hamilop("mol_LiH", "LiH.hamilop")   # plain-text export
 ```
 
@@ -44,7 +44,7 @@ hamzoo.export_hamilop("mol_LiH", "LiH.hamilop")   # plain-text export
 
 Electronic-structure Hamiltonians are at the centre. The other families are reference models with known solutions, chosen to isolate features of electronic structure.
 
-**PPP Pauli pack: 39 Hamiltonians.** 19 π-electron molecules (polyene chains, rings, diradicals, naphthalene/azulene) with Schulten parameters, in site, BLISS and Hückel bases.
+**PPP Pauli pack: 25 Hamiltonians.** 12 π-electron molecules (polyene chains, rings, m-xylylene, naphthalene/azulene) with Schulten parameters, in site, BLISS and Hückel bases.
 
 ```python
 from hamzoo import ppp_pack
@@ -56,7 +56,7 @@ H, header = ppp_pack.load("naphthalene", "bliss")
 Each reference value is checked against an exact solution (free fermions, Bethe ansatz, closed forms), an independent solver (PySCF full CI, OpenFermion) or a published value.
 
 ```bash
-pytest -q                               # 205 tests, under a minute
+pytest -q                               # 163 tests, under a minute
 ```
 
 ## Conventions
