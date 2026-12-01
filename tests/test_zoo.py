@@ -55,9 +55,9 @@ def test_ethylene_matches_ppptoolbox_export():
 
 
 # ---------------------------------------------------------------------- audit
-from hamzoo.audit import audit, parse_openfermion, fermion_charges   # noqa: E402
-from hamzoo.catalogue import CATALOGUE                                # noqa: E402
-from hamzoo.pauli import PauliSum as _PS                             # noqa: E402
+from hamzoo.audit import audit, parse_openfermion, fermion_charges   
+from hamzoo.catalogue import CATALOGUE                                
+from hamzoo.pauli import PauliSum as _PS                             
 
 
 @pytest.mark.parametrize("name", [n for n, i in CATALOGUE.items() if i.sector])
@@ -111,9 +111,9 @@ def test_two_block_ordering_gives_identical_lie_and_strang_spectra():
 
 
 # ---------------------------------------------------------------------- PPP Pauli pack and hamilop format
-import hashlib                                                         # noqa: E402
-from hamzoo import ppp_pack                                            # noqa: E402
-from hamzoo.hamilop import parse_hamilop, to_hamilop                   # noqa: E402
+import hashlib                                                         
+from hamzoo import ppp_pack                                            
+from hamzoo.hamilop import parse_hamilop, to_hamilop                   
 
 
 def test_pack_files_are_byte_identical_to_the_release():
