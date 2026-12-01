@@ -1,6 +1,6 @@
 # Hamiltonians-Zoo
 
-**A dataset of 80 qubit Hamiltonians for benchmarking quantum simulation **
+** A dataset of 80 qubit Hamiltonians for benchmarking quantum simulation **
 
 Every Hamiltonian comes ready to use: one documented convention, its symmetry sector, an exact ground-state energy validated against an independent reference, and a profile of the properties that set its simulation cost (commuting groups, pauli 1-norm, locality, diagonal fraction, coefficient diversity, exact product-formula Trotter errors, commutator weight). 
 
