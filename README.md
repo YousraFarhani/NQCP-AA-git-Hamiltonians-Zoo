@@ -81,13 +81,23 @@ To regenerate all data, figures and tables, run `scripts/verify_all.py`, `script
 
 New Hamiltonians are welcome if they come with an independent reference: an exact solution, an independent solver or implementation, or a published value. See `catalogue.py` for examples.
 
-## Citation and license
-Please also cite PySCF when using the molecular Hamiltonians. MIT license.
+## Citation
+
+If you use Hamiltonians-Zoo in your work, please cite:
+
+```bibtex
 @misc{hamiltonianzoo2026,
   author       = {Farhani, Yousra and Fabian, Marcel D. and Solomon, Gemma C.},
   title        = {hamiltonian-zoo: a verified, structure-annotated collection of benchmark qubit {H}amiltonians},
   year         = {2026},
   month        = nov,
-  note         = {Version 0.3.0, released 2026-11-29. MIT License},
+  note         = {Version 0.3.0, released 2026-11-29},
   howpublished = {\url{https://github.com/YousraFarhani/NQCP-AA-git-Hamiltonians-Zoo}}
 }
+```
+
+If you use the molecular Hamiltonians, please also cite [PySCF](https://pyscf.org/about.html#how-to-cite).
+
+## License
+
+Released under the [MIT License](LICENSE).
